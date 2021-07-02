@@ -59,6 +59,17 @@
 
 ----
 
+### 회고 👥
+<details>
+  <summary><b>데일리 회고</b></summary>
+  <ul>
+     <li><a href='https://github.com/woowacourse-teams/2021-botobo/wiki/7%EC%9B%942%EC%9D%BC(%EA%B8%88)-%ED%9A%8C%EA%B3%A0'>7월2일 회고</li>
+  </ul>
+</details>
+
+
+----
+
 ### 작성 양식 ✍🏻
 - [데일리 미팅](https://github.com/seovalue/a-piece-of-cake/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AF%B8%ED%8C%85-%EC%9E%91%EC%84%B1-%EC%96%91%EC%8B%9D)
 - [회의록]()
