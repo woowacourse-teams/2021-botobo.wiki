@@ -45,8 +45,8 @@
 <details>
   <summary><b>Week 1</b></summary>
   <ul>
-    <li><a href='https://github.com/woowacourse-team/2021-botobo/wiki/7%EC%9B%941%EC%9D%BC(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AF%B8%ED%8C%85'>7월1일</a></li>
-    <li><a href='https://github.com/woowacourse-team/2021-botobo/wiki/7%EC%9B%942%EC%9D%BC(%EA%B8%88)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AF%B8%ED%8C%85'>7월2일</a></li>
+    <li><a href='https://github.com/woowacourse-teams/2021-botobo/wiki/7%EC%9B%941%EC%9D%BC(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC'>7월1일</a></li>
+    <li><a href='https://github.com/woowacourse-teams/2021-botobo/wiki/7%EC%9B%942%EC%9D%BC(%EA%B8%88)-%EB%8D%B0%EC%9D%BC%EB%A6%AC'>7월2일</a></li>
   </ul>
 </details>
 
