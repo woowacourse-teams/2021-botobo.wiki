@@ -28,7 +28,7 @@
   <div markdown="1">
     <ul>
       <li> <a href="/">Frontend Convention</a> </li>
-      <li> <a href="https://github.com/woowacourse-teams/2021-botobo/wiki/BE-코드컨벤션.md">Backend Convention</a> </li>
+      <li> <a href="https://github.com/woowacourse-teams/2021-botobo/wiki/BE-%EC%BD%94%EB%93%9C%EC%BB%A8%EB%B2%A4%EC%85%98">Backend Convention</a> </li>
     </ul>
   </div>
 </details>
