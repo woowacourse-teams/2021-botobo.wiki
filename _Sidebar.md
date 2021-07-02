@@ -1,0 +1,66 @@
+### 보고 또 보고 (보또보) 
+
+[Home 🏡](https://github.com/woowacourse-teams/2021-botobo/wiki)
+
+----
+
+### 기획서 📌
+<div markdown="1">
+   <ul>
+      <li> <a href="https://github.com/seovalue/a-piece-of-cake/wiki/%EB%B3%B4%EB%98%90%EB%B3%B4-%EA%B8%B0%ED%9A%8D%EC%84%9C">기획서 🗒</a> </li>
+   </ul>
+</div>
+
+----
+
+### 팀 문화 👨‍👩‍👧‍👧
+- [팀 문화](/) <br>
+
+----
+
+### 팀 규칙 🤝
+- [Branch Strategy](/) <br>
+- [Commit Convention](/) <br>
+- [PR Convention](/)
+
+<details>
+  <summary>Code Convention</summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href="/">Frontend Convention</a> </li>
+      <li> <a href="https://github.com/woowacourse-teams/2021-botobo/wiki/BE-코드컨벤션.md">Backend Convention</a> </li>
+    </ul>
+  </div>
+</details>
+
+----
+
+### Documents 📃
+- [API 명세서](/)
+- [DataBase 명세서](/)
+
+----
+
+### 데일리 미팅 🌟
+<details>
+  <summary><b>Week 1</b></summary>
+  <ul>
+    <li><a href='https://github.com/woowacourse-team/2021-botobo/wiki/7%EC%9B%941%EC%9D%BC(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AF%B8%ED%8C%85'>7월1일</a></li>
+    <li><a href='https://github.com/woowacourse-team/2021-botobo/wiki/7%EC%9B%942%EC%9D%BC(%EA%B8%88)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AF%B8%ED%8C%85'>7월2일</a></li>
+  </ul>
+</details>
+
+----
+
+### 회의록 🗓
+<details>
+  <summary><b>Week 1</b></summary>
+</details>
+
+----
+
+### 작성 양식 ✍🏻
+- [데일리 미팅](https://github.com/seovalue/a-piece-of-cake/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AF%B8%ED%8C%85-%EC%9E%91%EC%84%B1-%EC%96%91%EC%8B%9D)
+- [회의록]()
+
+----
