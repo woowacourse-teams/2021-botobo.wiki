@@ -34,7 +34,7 @@
 ----
 
 ### Documents 📃
-- [API 명세서](/)
+- [API 명세서](https://github.com/woowacourse-teams/2021-botobo/wiki/api명세서)
 - [DataBase 명세서](/)
 
 ----
