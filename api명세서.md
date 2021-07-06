@@ -27,7 +27,6 @@
   ]
 }
 ```
----
 ## 퀴즈 생성
 `POST /quizzes`  
 ### Request
@@ -62,7 +61,6 @@
   ]
 }
 ```
----
 ## 특정 카테고리의 모든 카드 모아보기
 `GET /categories/{id}/cards`  
 ### Request
