@@ -19,9 +19,7 @@
 ----
 
 ### 팀 규칙 🤝
-- [Branch Strategy](/) <br>
-- [Commit Convention](/) <br>
-- [PR Convention](/)
+- [Branch, Commit, PR Convention](https://github.com/woowacourse-teams/2021-botobo/wiki/team-convention.md)
 
 <details>
   <summary>Code Convention</summary>
@@ -47,6 +45,7 @@
   <ul>
     <li><a href='https://github.com/woowacourse-teams/2021-botobo/wiki/7%EC%9B%941%EC%9D%BC(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC'>7월1일</a></li>
     <li><a href='https://github.com/woowacourse-teams/2021-botobo/wiki/7%EC%9B%942%EC%9D%BC(%EA%B8%88)-%EB%8D%B0%EC%9D%BC%EB%A6%AC'>7월2일</a></li>
+    <li><a href='https://github.com/woowacourse-teams/2021-botobo/wiki/7월6일(화)-데일리.md'>7월6일</a></li>
   </ul>
 </details>
 
