@@ -4,8 +4,7 @@
   
 ### Response
 ```json
-{
-  "categories": [
+[
     {
       "id": 1,
       "name": "Java",
@@ -24,8 +23,7 @@
       "description": "프론트엔드의 요즘 기술",
       "logoUrl": "botobo.io"
     }
-  ]
-}
+]
 ```
 ## 퀴즈 생성
 `POST /quizzes`  
@@ -41,8 +39,7 @@
 ```
 ### Response
 ```json
-{
-  "cards": [
+[
     {
       "id": 1,
       "question": "Spring의 IoC에 대해 설명해주세요",
@@ -50,8 +47,7 @@
       "categoryName": "Java"
     },
     ...
-  ]
-}
+]
 ```
 ## 특정 카테고리의 모든 카드 모아보기
 `GET /categories/{id}/cards`  
