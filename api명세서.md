@@ -32,7 +32,7 @@
 ### Request
 ```json
 {
-  "categories": [
+  "categoryIds": [
     1,
     2,
     3
@@ -50,12 +50,7 @@
         "id": 1,
         "content": "답변은~"
       },
-      "category": {
-        "id": 1,
-        "name": "JAVA",
-        "logoUrl": "botobo.io",
-        "description": "~~~"
-      }
+      "categoryName": "Java"
     },
     ...
   ]
