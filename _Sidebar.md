@@ -33,10 +33,8 @@
 
 ----
 
-### Documents 📃
-- [API 명세서](https://github.com/woowacourse-teams/2021-botobo/wiki/api명세서)
-- [DataBase 명세서](/)
-
+### 보또보 Study Log 🐸
+- [AWS 배포 및 Jenkins CI/CD 🐳](https://github.com/woowacourse-teams/2021-botobo/wiki/jenkins)
 <details>
   <summary>Git 해결법</summary>
   <div markdown="1">
@@ -45,6 +43,12 @@
     </ul>
   </div>
 </details>
+
+----
+
+### Documents 📃
+- [API 명세서](https://github.com/woowacourse-teams/2021-botobo/wiki/api명세서)
+- [DataBase 명세서](/)
 
 ----
 
