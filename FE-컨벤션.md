@@ -9,6 +9,8 @@
 - 패키지 매니저: yarn
 - prettier
   - printWidth: 80
+  - singleQuote: true
+  - arrowParens: 'always'
 - 컴포넌트: 함수형
 - props: 인자 구조 분해 할당으로 사용하기 `export const MyComponent = ({ myProp1, myProp2, myProp3 }) => {}`
 - 인자: 항상 객체로 전달
