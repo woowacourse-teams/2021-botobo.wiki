@@ -85,18 +85,41 @@
 }
 ```
 
-## 어드민
+## 어드민 - 카테고리 추가
 ### Request
 `POST /admin/categories`
 ### Response
-```
+```json
 {
-    "category": {
-        
+  "id": 1,
+  "name": "카테고리 이름",
+  "logoUrl": "botobo.io",
+  "description": "설명입니다."
 }
 ```
 
-
+## 어드민 - 카드추가
+### Request
+`POST /admin/cards`
+### Response
+```json
+{
+  "id": 1,
+  "question": "질문",
+  "categoryId": 1
+}
+```
+## 어드민 - 답변 추가
+### Request
+`POST /admin/answers`
+### Response
+```json
+{
+  "id": 1,
+  "content": "답변~",
+  "cardId": 1
+}
+```
 
 ## 예외
 ```json
