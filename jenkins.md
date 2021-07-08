@@ -28,8 +28,11 @@ sudo docker run -it --rm --name certbot \
   -v '/etc/letsencrypt:/etc/letsencrypt' \
   -v '/var/lib/letsencrypt:/var/lib/letsencrypt' \
   certbot/certbot certonly -d 'yourdomain.com' --manual --preferred-challenges dns --server https://acme-v02.api.letsencrypt.org/directory
-```
-4-1. TLS 명령 실행 중 나오는 값을 고급 설정>TXT 필드에 각각 구분하여 입력한다.
+
+
+TLS 명령 실행 중 나오는 값을 고급 설정>TXT 필드에 각각 구분하여 입력한다.
+```  
+
 5. 인증서를 현재 경로로 옮긴다.
 ```text
 cp /etc/letsencrypt/live/[도메인주소]/fullchain.pem ./ &&
