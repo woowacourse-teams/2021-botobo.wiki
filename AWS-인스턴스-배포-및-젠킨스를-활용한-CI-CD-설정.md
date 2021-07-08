@@ -17,11 +17,12 @@ sudo curl -L "https://github.com/docker/compose/releases/download/1.23.2/docker-
 sudo chmod +x /usr/local/bin/docker-compose && \
 sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
 ```
-3. 내도메인.한국(https://xn--220b31d95hq8o.xn--3e0b707e/)을 이용해 도메인을 생성한다.
+3. [내도메인.한국](https://xn--220b31d95hq8o.xn--3e0b707e/)을 이용해 도메인을 생성한다.
 ```text
 // 고급 설정
 IP연결(A)에 연결할 인스턴스의 public IP를 작성한다.
 ```
+
 4. TLS를 설정한다.
 ```
 sudo docker run -it --rm --name certbot \
@@ -100,7 +101,7 @@ http {
 ```text
 sudo docker build -t nextstep/reverse-proxy:0.0.2 . && \
 sudo docker run -d -p 80:80 -p 443:443 --name proxy nextstep/reverse-proxy:0.0.2
-
+```
 9. 운영 DB를 설치한다.
 ```text
 sudo apt update && sudo apt install mysql-server
@@ -115,7 +116,21 @@ CREATE DATABASE {schema} DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
 grant all privileges on {schema}.* to {MySQL 유저명}@'{WAS Server Private IP}';
 flush privileges;
 ```
+11. 자바 설치
+```text
+sudo apt update && sudo apt install default-jre && sudo apt install default-jdk
+```
 
+12. 빌드
+```text
+./gradlew clean build
+
+// jar file 찾기
+find ./* -name "*jar"
+
+// 실행
+nohup java -jar -Dspring.profiles.active=dev [jar파일명] 2>&1 &
+```
 ## 젠킨스 CI/CD 설정하기
 * 보또보 팀 Jenkins url: http://52.79.46.9:8080/
 > 상황 가정: 젠킨스 인스턴스와 서버 인스턴스가 구분되어있다.  
