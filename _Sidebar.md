@@ -37,6 +37,15 @@
 - [API 명세서](https://github.com/woowacourse-teams/2021-botobo/wiki/api명세서)
 - [DataBase 명세서](/)
 
+<details>
+  <summary>Git 해결법</summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href="https://github.com/woowacourse-teams/2021-botobo/wiki/git-rebase">How to Git Rebase</a> </li>
+    </ul>
+  </div>
+</details>
+
 ----
 
 ### 데일리 미팅 🌟
