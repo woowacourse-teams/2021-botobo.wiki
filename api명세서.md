@@ -1,7 +1,6 @@
 ## 카테고리 보기
-`GET /categories`  
 ### Request
-  
+`GET /categories`  
 ### Response
 ```json
 [
@@ -28,9 +27,9 @@
     }
 ]
 ```
-## 퀴즈 생성
-`POST /quizzes`  
+## 퀴즈 생성 
 ### Request
+`POST /quizzes` 
 ```json
 {
   "categoryIds": [
@@ -52,10 +51,9 @@
     ...
 ]
 ```
-## 특정 카테고리의 모든 카드 모아보기
-`GET /categories/{id}/cards`  
+## 특정 카테고리의 모든 카드 모아보기  
 ### Request
-  
+`GET /categories/{id}/cards`
 ### Response
 ```json
 {
@@ -86,6 +84,19 @@
   ]
 }
 ```
+
+## 어드민
+### Request
+`POST /admin/categories`
+### Response
+```
+{
+    "category": {
+        
+}
+```
+
+
 
 ## 예외
 ```json
