@@ -40,6 +40,7 @@
   <div markdown="1">
     <ul>
       <li> <a href="https://github.com/woowacourse-teams/2021-botobo/wiki/git-rebase">How to Git Rebase</a> </li>
+      <li> <a href="https://github.com/woowacourse-teams/2021-botobo/wiki/%EC%9E%98%EB%AA%BB%EB%90%9C-%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98%EC%97%90%EC%84%9C-rebase%EB%A5%BC-%EC%8B%9C%EB%8F%84%ED%96%88%EC%9D%84-%EB%95%8C-%EB%8B%A4%EB%A5%B8-%EB%B8%8C%EB%9E%9C%EC%B9%98%EB%A1%9C-%ED%83%88%EC%B6%9C%ED%95%98%EA%B3%A0-%EC%8B%B6%EB%8B%A4%EB%A9%B4%3F"> 잘못된 깃 브랜치에서 탈출하고 싶다면? </a> </li>
     </ul>
   </div>
 </details>
