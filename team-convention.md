@@ -13,6 +13,7 @@
 * fix: 버그 수정  
 * refactor: 코드 리팩토링  
 * docs: 문서 관련  
+* test : 테스트 추가 및 수정
 * etc: 빌드 관련, CI 설정, 스타일 설정, 그 외   
 
 ## PR Convention
