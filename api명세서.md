@@ -60,8 +60,9 @@
   "categoryName": "카테고리명",
   "cards": [
     {
+      "id": 1,
       "question": "Spring의 IoC에 대해 설명해주세요",
-      "answers": "답변은 ~"
+      "answer": "답변은 ~"
     },
     ...
   ]
