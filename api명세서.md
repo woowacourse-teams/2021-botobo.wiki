@@ -59,26 +59,9 @@
 {
   "cards": [
     {
-      "id": 3,
+      "categoryName": "카테고리명",
       "question": "Spring의 IoC에 대해 설명해주세요",
-      "answers": [
-        {
-          "id": 1,
-          "content": "답변은~"
-        },
-        {
-          "id": 2,
-          "content": "답변은~"
-        },
-        {
-          "id": 3,
-          "content": "답변은~"
-        },
-        {
-          "id": 4,
-          "content": "답변은~"
-        }
-      ]
+      "answers": "답변은 ~"
     },
     ...
   ]
@@ -125,5 +108,42 @@
 ```json
 {
     "message": "예외 메시지"
+}
+```
+
+---
+
+## 이전 API 명세서
+## 특정 카테고리의 모든 카드 모아보기  
+### Request
+`GET /categories/{id}/cards`
+### Response
+```json
+{
+  "cards": [
+    {
+      "id": 3,
+      "question": "Spring의 IoC에 대해 설명해주세요",
+      "answers": [
+        {
+          "id": 1,
+          "content": "답변은~"
+        },
+        {
+          "id": 2,
+          "content": "답변은~"
+        },
+        {
+          "id": 3,
+          "content": "답변은~"
+        },
+        {
+          "id": 4,
+          "content": "답변은~"
+        }
+      ]
+    },
+    ...
+  ]
 }
 ```
