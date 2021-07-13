@@ -57,9 +57,9 @@
 ### Response
 ```json
 {
+  "categoryName": "카테고리명",
   "cards": [
     {
-      "categoryName": "카테고리명",
       "question": "Spring의 IoC에 대해 설명해주세요",
       "answers": "답변은 ~"
     },
