@@ -45,6 +45,8 @@
   </div>
 </details>
 
+- [서브모듈 적용기](https://github.com/woowacourse-teams/2021-botobo/wiki/%EC%84%9C%EB%B8%8C%EB%AA%A8%EB%93%88-%EC%A0%81%EC%9A%A9%EA%B8%B0)
+
 ----
 
 ### Documents 📃
