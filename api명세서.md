@@ -7,23 +7,17 @@
     {
       "id": 1,
       "name": "Java",
-      "description": "스프링의 기초가 되는 언어",
       "cardCount": 20,
-      "logoUrl": "botobo.io"
     },
     {
       "id": 2,
       "name": "Javascript",
-      "description": "프론트엔드의 기초가 되는 언어",
       "cardCount": 15,
-      "logoUrl": "botobo.io"
     },
     {
       "id": 3,
       "name": "React",
-      "description": "프론트엔드의 요즘 기술",
       "cardCount": 8,
-      "logoUrl": "botobo.io"
     }
 ]
 ```
@@ -76,9 +70,7 @@
 ```json
 {
   "id": 1,
-  "name": "카테고리 이름",
-  "logoUrl": "botobo.io",
-  "description": "설명입니다."
+  "name": "카테고리 이름"
 }
 ```
 
