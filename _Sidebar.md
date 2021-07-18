@@ -51,7 +51,7 @@
 
 ### Documents 📃
 - [API 명세서](https://github.com/woowacourse-teams/2021-botobo/wiki/api명세서)
-- [DataBase 명세서](/)
+- [Table 명세서](https://github.com/woowacourse-teams/2021-botobo/wiki/Table-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [Dummy Data](https://github.com/woowacourse-teams/2021-botobo/wiki/%EB%8D%94%EB%AF%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B9%99)
 
 ----
