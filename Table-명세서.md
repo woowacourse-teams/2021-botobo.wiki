@@ -16,6 +16,7 @@
 * isDeleted
 * workbook_id
 * user_id
+* encounter_count
 * isNextQuiz
 * isBookmark
 // List<Comment>
