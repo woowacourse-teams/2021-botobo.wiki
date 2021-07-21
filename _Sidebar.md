@@ -30,10 +30,12 @@
     </ul>
   </div>
 </details>
+
 ----
 
 ### 보또보 Study Log 🐸
 - [AWS 배포 및 Jenkins CI/CD 🐳](https://github.com/woowacourse-teams/2021-botobo/wiki/AWS-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EB%B0%B0%ED%8F%AC-%EB%B0%8F-%EC%A0%A0%ED%82%A8%EC%8A%A4%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-CI-CD-%EC%84%A4%EC%A0%95)
+- [서브모듈 적용기](https://github.com/woowacourse-teams/2021-botobo/wiki/%EC%84%9C%EB%B8%8C%EB%AA%A8%EB%93%88-%EC%A0%81%EC%9A%A9%EA%B8%B0)  
 <details>
   <summary>Git 해결법</summary>
   <div markdown="1">
@@ -43,8 +45,6 @@
     </ul>
   </div>
 </details>
-
-- [서브모듈 적용기](https://github.com/woowacourse-teams/2021-botobo/wiki/%EC%84%9C%EB%B8%8C%EB%AA%A8%EB%93%88-%EC%A0%81%EC%9A%A9%EA%B8%B0)
 
 ----
 
