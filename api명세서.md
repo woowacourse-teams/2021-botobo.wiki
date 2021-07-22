@@ -45,6 +45,14 @@
     ...
 ]
 ```
+
+## 비회원 퀴즈 생성
+### Request
+`GET /api/quizzes/guest`
+### Response
+퀴즈 생성과 동일
+
+
 ## 특정 카테고리의 모든 카드 모아보기  
 ### Request
 `GET /categories/{id}/cards`
