@@ -66,7 +66,8 @@
       "id": 1,
       "question": "Spring의 IoC에 대해 설명해주세요",
       "answer": "답변은 ~",
-      "isBookmark": True
+      "isBookmark": True,
+      "encounterCount": 3
     },
     ...
   ]
@@ -152,42 +153,5 @@
 ```json
 {
     "message": "예외 메시지"
-}
-```
-
----
-
-## 이전 API 명세서
-## 특정 문제집의 모든 카드 모아보기  
-### Request
-`GET /workbooks/{id}/cards`
-### Response
-```json
-{
-  "cards": [
-    {
-      "id": 3,
-      "question": "Spring의 IoC에 대해 설명해주세요",
-      "answers": [
-        {
-          "id": 1,
-          "content": "답변은~"
-        },
-        {
-          "id": 2,
-          "content": "답변은~"
-        },
-        {
-          "id": 3,
-          "content": "답변은~"
-        },
-        {
-          "id": 4,
-          "content": "답변은~"
-        }
-      ]
-    },
-    ...
-  ]
 }
 ```
