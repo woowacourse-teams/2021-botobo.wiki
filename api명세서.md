@@ -132,7 +132,8 @@
   "question": "질문",
   "answer": "답변",
   "workbookId": 1,
-  "isBookmark": false
+  "isBookmark": false,
+  "isNextQuiz": false
 }
 ```
 
@@ -143,7 +144,8 @@
 {
   "question": "바뀐 질문",
   "answer": "바뀐 답변",
-  "isBookmark": true
+  "isBookmark": true,
+  "isNextQuiz": true
 }
 ```
 ### Response
@@ -153,7 +155,8 @@
   "question": "바뀐 질문",
   "answer": "바뀐 답변",
   "workbookId": 1,
-  "isBookmark": true
+  "isBookmark": true,
+  "isNextQuiz": true
 }
 ```
 
