@@ -26,7 +26,7 @@
 `POST /quizzes` 
 ```json
 {
-  "categoryIds": [
+  "workbookIds": [
     1,
     2,
     3
@@ -40,7 +40,7 @@
       "id": 1,
       "question": "Spring의 IoC에 대해 설명해주세요",
       "answer": "답변은~",
-      "categoryName": "Java"
+      "workbookName": "Java"
     },
     ...
 ]
@@ -59,7 +59,7 @@
 ### Response
 ```json
 {
-  "categoryName": "문제집명",
+  "workbookName": "문제집명",
   "cards": [
     {
       "id": 1,
@@ -131,7 +131,7 @@
 {
   "id": 1,
   "question": "질문",
-  "categoryId": 1
+  "workbookId": 1
 }
 ```
 ## 어드민 - 답변 추가
