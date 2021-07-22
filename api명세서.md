@@ -138,11 +138,12 @@
 
 ## 카드수정
 ### Request
-`PUT /api/cards/{id}`
+`PUT /cards/{id}`
 ```json
 {
   "question": "바뀐 질문",
-  "answer": "바뀐 답변"
+  "answer": "바뀐 답변",
+  "isBookmark": true
 }
 ```
 ### Response
@@ -152,7 +153,7 @@
   "question": "바뀐 질문",
   "answer": "바뀐 답변",
   "workbookId": 1,
-  "isBookmark": false
+  "isBookmark": true
 }
 ```
 
