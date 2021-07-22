@@ -63,6 +63,22 @@
 }
 ```
 
+## 공유 문제집 검색 기능
+### Request
+`GET /api/workbook/public?search=Javascript`
+### Response
+```json
+[
+    {
+     "id": 1,
+     "name": "workbook",
+     "cardCount": 1,
+     "author": "joanne"
+    }
+..
+]
+```
+
 ## 어드민 - 카테고리 추가
 ### Request
 `POST /admin/categories`
