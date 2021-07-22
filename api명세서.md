@@ -1,6 +1,6 @@
 ## 문제집 보기
 ### Request
-`GET /categories`  
+`GET /workbooks`  
 ### Response
 ```json
 [
@@ -55,7 +55,7 @@
 
 ## 특정 문제집의 모든 카드 모아보기  
 ### Request
-`GET /categories/{id}/cards`
+`GET /workbooks/{id}/cards`
 ### Response
 ```json
 {
@@ -114,7 +114,7 @@
 
 ## 어드민 - 문제집 추가
 ### Request
-`POST /admin/categories`
+`POST /admin/workbooks`
 ### Response
 ```json
 {
@@ -158,7 +158,7 @@
 ## 이전 API 명세서
 ## 특정 문제집의 모든 카드 모아보기  
 ### Request
-`GET /categories/{id}/cards`
+`GET /workbooks/{id}/cards`
 ### Response
 ```json
 {
