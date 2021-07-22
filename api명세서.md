@@ -115,6 +115,47 @@
 }
 ```
 
+## 카드추가
+### Request
+`POST /cards`
+```json
+{
+  "question": "질문",
+  "answer": "답변",
+  "workbookId": 1
+}
+```
+### Response
+```json
+{
+  "id": 1,
+  "question": "질문",
+  "answer": "답변",
+  "workbookId": 1,
+  "isBookmark": false
+}
+```
+
+## 카드수정
+### Request
+`PUT /cards/{id}`
+```json
+{
+  "question": "바뀐 질문",
+  "answer": "바뀐 답변"
+}
+```
+### Response
+```json
+{
+  "id": 1,
+  "question": "바뀐 질문",
+  "answer": "바뀐 답변",
+  "workbookId": 1,
+  "isBookmark": false
+}
+```
+
 ## 어드민 - 문제집 추가
 ### Request
 `POST /admin/workbooks`
