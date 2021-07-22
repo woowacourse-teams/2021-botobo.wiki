@@ -115,6 +115,32 @@
 }
 ```
 
+## 카드 가져가기
+### Request
+`POST api/workbooks/{id}/cards`
+```json
+{
+  "cardsId": [1, 2, 3]
+}
+```
+
+## 퀴즈 바로풀기
+### Request
+`GET api/quizzes/{id}`
+### Response
+```json
+[
+    {
+      "id": 1,
+      "question": "Spring의 IoC에 대해 설명해주세요",
+      "answer": "답변은~",
+      "encounterCount": 1
+      "workbookName": "Java"
+    },
+    ...
+]
+```
+
 ## 카드추가
 ### Request
 `POST /api/cards`
