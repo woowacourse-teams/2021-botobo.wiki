@@ -79,6 +79,28 @@
 ]
 ```
 
+## 공유 문제집 상세
+### Request
+`GET /api/workbooks/public/{id}`
+### Response
+```json
+[
+    {
+     "id":1,
+     "workbookName": "workkbook",
+     "cardCount": 1,
+     "tags": [ ],
+     "cards": [
+                {
+                 "id":
+                 "question":
+                 "answer":
+                }
+               ]
+     }
+]
+```
+
 ## 어드민 - 카테고리 추가
 ### Request
 `POST /admin/categories`
