@@ -89,14 +89,17 @@
      "id":1,
      "workbookName": "workkbook",
      "cardCount": 1,
-     "tags": [ ],
+     "tags": [{
+        "id":1,
+        "tagName": "오즈"
+     }
+    ],
      "cards": [
-                {
-                 "id":
-                 "question":
-                 "answer":
-                }
-               ]
+    {
+      "id": 1,
+      "question": "Spring의 IoC에 대해 설명해주세요",
+      "answer": "답변은 ~"
+    }],
      }
 ]
 ```
