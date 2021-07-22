@@ -1,4 +1,4 @@
-## 카테고리 보기
+## 문제집 보기
 ### Request
 `GET /categories`  
 ### Response
@@ -53,13 +53,13 @@
 퀴즈 생성과 동일
 
 
-## 특정 카테고리의 모든 카드 모아보기  
+## 특정 문제집의 모든 카드 모아보기  
 ### Request
 `GET /categories/{id}/cards`
 ### Response
 ```json
 {
-  "categoryName": "카테고리명",
+  "categoryName": "문제집명",
   "cards": [
     {
       "id": 1,
@@ -112,14 +112,14 @@
 }
 ```
 
-## 어드민 - 카테고리 추가
+## 어드민 - 문제집 추가
 ### Request
 `POST /admin/categories`
 ### Response
 ```json
 {
   "id": 1,
-  "name": "카테고리 이름"
+  "name": "문제집 이름"
 }
 ```
 
@@ -156,7 +156,7 @@
 ---
 
 ## 이전 API 명세서
-## 특정 카테고리의 모든 카드 모아보기  
+## 특정 문제집의 모든 카드 모아보기  
 ### Request
 `GET /categories/{id}/cards`
 ### Response
