@@ -1,6 +1,6 @@
 ## 문제집 보기
 ### Request
-`GET /workbooks`  
+`GET /api/workbooks`  
 ### Response
 ```json
 [
@@ -23,7 +23,7 @@
 ```
 ## 퀴즈 생성 
 ### Request
-`POST /quizzes` 
+`POST /api/quizzes` 
 ```json
 {
   "workbookIds": [
@@ -56,7 +56,7 @@
 
 ## 특정 문제집의 모든 카드 모아보기  
 ### Request
-`GET /workbooks/{id}/cards`
+`GET /api/workbooks/{id}/cards`
 ### Response
 ```json
 {
@@ -117,7 +117,7 @@
 
 ## 카드추가
 ### Request
-`POST /cards`
+`POST /api/cards`
 ```json
 {
   "question": "질문",
@@ -138,7 +138,7 @@
 
 ## 카드수정
 ### Request
-`PUT /cards/{id}`
+`PUT /api/cards/{id}`
 ```json
 {
   "question": "바뀐 질문",
@@ -158,7 +158,7 @@
 
 ## 어드민 - 문제집 추가
 ### Request
-`POST /admin/workbooks`
+`POST /api/admin/workbooks`
 ### Response
 ```json
 {
@@ -169,7 +169,7 @@
 
 ## 어드민 - 카드추가
 ### Request
-`POST /admin/cards`
+`POST /api/admin/cards`
 ### Response
 ```json
 {
