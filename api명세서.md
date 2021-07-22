@@ -1,9 +1,11 @@
 ## 로그인
 ## Request
 `POST /api/login`
+```json
 {
   "code" : "githubCode"
 }
+```
 ## Response
 ```json
 {
