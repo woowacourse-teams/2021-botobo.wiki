@@ -144,8 +144,7 @@
 {
   "question": "바뀐 질문",
   "answer": "바뀐 답변",
-  "isBookmark": true,
-  "isNextQuiz": true
+  "isBookmark": true
 }
 ```
 ### Response
@@ -155,8 +154,7 @@
   "question": "바뀐 질문",
   "answer": "바뀐 답변",
   "workbookId": 1,
-  "isBookmark": true,
-  "isNextQuiz": true
+  "isBookmark": true
 }
 ```
 
