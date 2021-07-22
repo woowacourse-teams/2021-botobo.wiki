@@ -117,7 +117,7 @@
 
 ## 카드 가져가기
 ### Request
-`POST api/workbooks/{id}/cards`
+`POST api/workbooks/{workbookId}/cards`
 ```json
 {
   "cardsId": [1, 2, 3]
@@ -126,7 +126,7 @@
 
 ## 퀴즈 바로풀기
 ### Request
-`GET api/quizzes/{id}`
+`GET api/quizzes/{workbookId}`
 ### Response
 ```json
 [
