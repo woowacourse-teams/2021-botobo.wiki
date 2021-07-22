@@ -1,3 +1,15 @@
+## 로그인
+## Request
+`POST /api/login`
+{
+  "code" : "githubCode"
+}
+## Response
+```json
+{
+  "accessToken" : "botobo.access.token"
+}
+```
 ## 문제집 보기
 ### Request
 `GET /api/workbooks`  
