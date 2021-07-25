@@ -83,6 +83,7 @@
 ### Response
 ```json
 {
+  "workbookId": {id}
   "workbookName": "문제집명",
   "cards": [
     {
