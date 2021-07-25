@@ -120,7 +120,7 @@
 ```json
 {
      "id":1,
-     "workbookName": "workkbook",
+     "workbookName": "workbook",
      "cardCount": 1,
      "tags": [
       {
@@ -181,8 +181,8 @@
   "question": "질문",
   "answer": "답변",
   "workbookId": 1,
-  "isBookmark": false,
-  "isNextQuiz": false
+  "bookmark": false,
+  "nextQuiz": false
 }
 ```
 
@@ -195,9 +195,8 @@
   "answer": "바뀐 답변",
   "workbookId": 1,
   "encounterCount": 1,
-  "nextQuiz": true
   "bookmark": true,
-
+  "nextQuiz": true
 }
 ```
 ### Response
