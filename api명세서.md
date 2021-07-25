@@ -65,6 +65,7 @@
 ### Request
 `GET /api/quizzes/guest`
 ### Response
+```
 [
     {
         "id": null,
@@ -74,7 +75,7 @@
         "encounterCount": 0
     },
 ]
-
+```
 
 
 ## 특정 문제집의 모든 카드 모아보기  
