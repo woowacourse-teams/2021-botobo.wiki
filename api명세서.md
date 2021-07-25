@@ -208,7 +208,7 @@
   "answer": "바뀐 답변",
   "workbookId": 1,
   "encounterCount": 1,
-  "nextQuiz": true
+  "nextQuiz": true,
   "bookmark": true,
 }
 ```
