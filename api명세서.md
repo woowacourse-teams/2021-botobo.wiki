@@ -65,7 +65,16 @@
 ### Request
 `GET /api/quizzes/guest`
 ### Response
-퀴즈 생성과 동일
+[
+    {
+        "id": null,
+        "question": "HTTP Method의 종류에 대해 설명해주세요.",
+        "answer": "GET, POST, UPDATE, DELETE, PUT",
+        "workbookName": "비회원 문제집",
+        "encounterCount": 0
+    },
+]
+
 
 
 ## 특정 문제집의 모든 카드 모아보기  
