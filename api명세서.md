@@ -79,11 +79,11 @@
 
 ## 특정 문제집의 모든 카드 모아보기  
 ### Request
-`GET /api/workbooks/{id}/cards`
+`GET /api/workbooks/1/cards`
 ### Response
 ```json
 {
-  "workbookId": {id}
+  "workbookId": 1,
   "workbookName": "문제집명",
   "cards": [
     {
