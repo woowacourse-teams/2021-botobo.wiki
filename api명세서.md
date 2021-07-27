@@ -22,16 +22,19 @@
       "id": 1,
       "name": "Java",
       "cardCount": 20,
+      "opened": true
     },
     {
       "id": 2,
       "name": "Javascript",
       "cardCount": 15,
+      "opened": true
     },
     {
       "id": 3,
       "name": "React",
       "cardCount": 8,
+      "opened": false
     }
 ]
 ```
