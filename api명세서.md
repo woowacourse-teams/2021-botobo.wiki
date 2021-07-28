@@ -12,6 +12,24 @@
   "accessToken" : "botobo.access.token"
 }
 ```
+## 문제집 추가
+### Request
+`POST /api/workbooks` 
+```json
+{
+  "name" : "Java 문제집",
+  "opened" : true
+}
+``` 
+### Response
+```json
+{
+  "id" : 1,
+  "name" : "Java 문제집",
+  "opened" : true,
+  "cardCount" : 0
+}
+```
 ## 문제집 보기
 ### Request
 `GET /api/workbooks`  
@@ -38,6 +56,31 @@
     }
 ]
 ```
+## 문제집 수정
+### Request
+`PUT /api/workbooks/{id}` 
+```json
+{
+  "name" : "Java 문제집",
+  "opened" : true,
+  "cardCount" : 0
+}
+``` 
+### Response
+```json
+{
+  "id" : 1,
+  "name" : "Java 문제집 수정",
+  "opened" : false,
+  "cardCount" : 0
+}
+```
+## 문제집 삭제
+### Request
+`DELETE /api/workbooks/{id}` 
+
+### Response
+
 ## 퀴즈 생성 
 ### Request
 `POST /api/quizzes` 
