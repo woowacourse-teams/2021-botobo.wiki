@@ -216,7 +216,7 @@
 
 ## 공유 문제집 검색 기능
 ### Request
-`GET /api/workbook/public?search=Javascript`
+`GET /api/workbooks/public?search=Javascript`
 ### Response
 ```json
 [
