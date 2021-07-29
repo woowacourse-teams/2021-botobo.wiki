@@ -19,7 +19,16 @@
 {
   "name" : "Java 문제집",
   "opened" : true,
-  "tags" : ["java", "자바"]
+  "tags": [
+      {
+        "id": 0,
+        "name": "java"
+      },
+      {
+        "id": 0,
+        "name": "자바"
+      }
+   ]
 }
 ``` 
 ### Response
