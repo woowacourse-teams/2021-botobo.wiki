@@ -54,15 +54,26 @@
     },
     {
       "id": 2,
-      "name": "Javascript",
+      "name": "Spring",
       "cardCount": 15,
-      "opened": true
+      "opened": true,
+      "tags": [
+        {
+          "id": 1,
+          "name": "java"
+        },
+        {
+          "id": 3,
+          "name": "스프링"
+        }
+      ]
     },
     {
       "id": 3,
       "name": "React",
       "cardCount": 8,
-      "opened": false
+      "opened": false,
+      "tags": []
     }
 ]
 ```
