@@ -95,7 +95,8 @@
 {
   "name" : "Java 문제집",
   "opened" : true,
-  "cardCount" : 0
+  "cardCount" : 0,
+  "tags" : ["java", "자바", "보또보"]
 }
 ``` 
 ### Response
