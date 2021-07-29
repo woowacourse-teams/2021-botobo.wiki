@@ -270,7 +270,7 @@
 `POST api/workbooks/{workbookId}/cards`
 ```json
 {
-  "cardsId": [1, 2, 3]
+  "cardIds": [1, 2, 3]
 }
 ```
 
