@@ -105,7 +105,17 @@
   "id" : 1,
   "name" : "Java 문제집 수정",
   "opened" : false,
-  "cardCount" : 0
+  "cardCount" : 0,
+  "tags": [
+      {
+        "id": 1,
+        "name": "java"
+      },
+      {
+        "id": 2,
+        "name": "자바"
+      }
+   ]
 }
 ```
 ## 문제집 삭제
