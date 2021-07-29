@@ -246,7 +246,7 @@
 ### Response
 ```json
 {
-     "id":1,
+     "workbookId":1,
      "workbookName": "workbook",
      "cardCount": 1,
      "tags": [
