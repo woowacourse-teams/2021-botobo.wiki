@@ -96,7 +96,19 @@
   "name" : "Java 문제집",
   "opened" : true,
   "cardCount" : 0,
-  "tags" : ["java", "자바", "보또보"]
+  "tags": [
+      {
+        "id": 1,
+        "name": "java"
+      },
+      {
+        "id": 2,
+        "name": "자바"
+      },
+      {
+        "name": "보또보"
+      }
+   ]
 }
 ``` 
 ### Response
