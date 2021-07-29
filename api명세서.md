@@ -18,7 +18,8 @@
 ```json
 {
   "name" : "Java 문제집",
-  "opened" : true
+  "opened" : true,
+  "tags" : ["java", "자바"]
 }
 ``` 
 ### Response
@@ -27,7 +28,17 @@
   "id" : 1,
   "name" : "Java 문제집",
   "opened" : true,
-  "cardCount" : 0
+  "cardCount" : 0,
+  "tags": [
+      {
+        "id": 1,
+        "name": "java"
+      },
+      {
+        "id": 2,
+        "name": "자바"
+      }
+   ]
 }
 ```
 ## 문제집 보기
