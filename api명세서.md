@@ -114,6 +114,10 @@
       {
         "id": 2,
         "name": "자바"
+      },
+      {
+        "id": 3,
+        "name": "보또보"
       }
    ]
 }
@@ -198,7 +202,17 @@
      "id": 1,
      "name": "workbook",
      "cardCount": 1,
-     "author": "joanne"
+     "author": "joanne",
+     "tags": [
+      {
+        "id": 1,
+        "name": "javascript"
+      },
+      {
+        "id": 2,
+        "name": "자바"
+      }
+     ]
     }
 ..
 ]
