@@ -40,7 +40,17 @@
       "id": 1,
       "name": "Java",
       "cardCount": 20,
-      "opened": true
+      "opened": true,
+      "tags": [
+        {
+          "id": 1,
+          "name": "java"
+        },
+        {
+          "id": 2,
+          "name": "자바"
+        }
+      ]
     },
     {
       "id": 2,
