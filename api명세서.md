@@ -195,7 +195,7 @@
 
 ## 특정 문제집의 모든 카드 모아보기  
 ### Request
-`GET /api/workbooks/1/cards`
+`GET /api/workbooks/{id}/cards`
 ### Response
 ```json
 {
@@ -271,6 +271,25 @@
 ```json
 {
   "cardIds": [1, 2, 3]
+}
+```
+
+## Response
+Location Header: /api/workbooks/{workbookId}/cards
+```json
+{
+  "workbookId": 1,
+  "workbookName": "문제집명",
+  "cards": [
+    {
+      "id": 1,
+      "question": "Spring의 IoC에 대해 설명해주세요",
+      "answer": "답변은 ~",
+      "isBookmark": true,
+      "encounterCount": 3
+    },
+    ...
+  ]
 }
 ```
 
