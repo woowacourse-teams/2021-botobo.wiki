@@ -344,7 +344,7 @@ Location Header: /api/workbooks/{workbookId}/cards
 }
 ```
 
-## '또 보기 카드 등록'
+## '또 보기' 카드 등록
 ### Request
 `PUT api/cards/next-quiz`
 ```json
