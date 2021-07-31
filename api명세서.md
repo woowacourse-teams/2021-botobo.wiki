@@ -265,7 +265,7 @@
 }
 ```
 
-## 카드 가져가기
+## 문제집으로 카드 가져가기
 ### Request
 `POST api/workbooks/{workbookId}/cards`
 ```json
