@@ -275,6 +275,7 @@
 ```
 
 ## Response
+HTTP status: 201 created
 Location Header: /api/workbooks/{workbookId}/cards
 ```json
 {
