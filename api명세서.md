@@ -277,22 +277,7 @@
 ## Response
 HTTP status: 201 created
 Location Header: /api/workbooks/{workbookId}/cards
-```json
-{
-  "workbookId": 1,
-  "workbookName": "문제집명",
-  "cards": [
-    {
-      "id": 1,
-      "question": "Spring의 IoC에 대해 설명해주세요",
-      "answer": "답변은 ~",
-      "isBookmark": true,
-      "encounterCount": 3
-    },
-    ...
-  ]
-}
-```
+
 
 ## 퀴즈 바로풀기
 ### Request
