@@ -21,6 +21,7 @@
 ### 팀 규칙 🤝
 - [Branch, Commit, PR Convention](https://github.com/woowacourse-teams/2021-botobo/wiki/team-convention)
 - [서브모듈 전략](https://github.com/woowacourse-teams/2021-botobo/wiki/%EC%84%9C%EB%B8%8C%EB%AA%A8%EB%93%88-%EC%A0%84%EB%9E%B5)
+- [로깅 전략](https://github.com/woowacourse-teams/2021-botobo/wiki/%EB%A1%9C%EA%B9%85-%EC%A0%84%EB%9E%B5)
 <details>
   <summary>Code Convention</summary>
   <div markdown="1">
