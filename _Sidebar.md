@@ -49,31 +49,15 @@
 
 ----
 
-### 데일리 미팅 🌟
-<details>
-  <summary><b>Week 1</b></summary>
-  <ul>
-    <li><a href='https://github.com/woowacourse-teams/2021-botobo/wiki/7%EC%9B%941%EC%9D%BC(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC'>7월1일</a></li>
-    <li><a href='https://github.com/woowacourse-teams/2021-botobo/wiki/7%EC%9B%942%EC%9D%BC(%EA%B8%88)-%EB%8D%B0%EC%9D%BC%EB%A6%AC'>7월2일</a></li>
-    <li><a href='https://github.com/woowacourse-teams/2021-botobo/wiki/7월6일(화)-데일리'>7월6일</a></li>
-  </ul>
-</details>
-<details>
-<summary><b>Week 2</b></summary>
-  <ul>
-    <li><a href='https://github.com/woowacourse-teams/2021-botobo/wiki/7%EC%9B%9414%EC%9D%BC(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%AF%B8%ED%8C%85'>7월14일</a></li>
-  </ul>
-</details>
+### 데일리 미팅 및 회의록 🐳
+* [1차 스프린트 1차 데일리 미팅](https://github.com/woowacourse-teams/2021-botobo/wiki/7%EC%9B%941%EC%9D%BC(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
+* [1차 스프린트 2차 데일리 미팅](https://github.com/woowacourse-teams/2021-botobo/wiki/7%EC%9B%942%EC%9D%BC(%EA%B8%88)-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
+* [1차 스프린트 3차 데일리 미팅](https://github.com/woowacourse-teams/2021-botobo/wiki/7월6일(화)-데일리)
+* [2차 스프린트 데일리 미팅](https://github.com/woowacourse-teams/2021-botobo/wiki/7%EC%9B%9414%EC%9D%BC(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EB%AF%B8%ED%8C%85)
 
-----
+ > 2차 ~ 4차 회의 및 데일리 미팅은 디스코드에서 진행되어 이슈로 반영되었습니다. 
 
-### 회의록 🗓
-<details>
-  <summary><b>Week 1</b></summary>
-  <ul>
-    <li><a href='https://github.com/woowacourse-teams/2021-botobo/wiki/7%EC%9B%945%EC%9D%BC(%EC%9B%94)-%ED%9A%8C%EC%9D%98'>7월 5일 회의록</li>
-  </ul>
-</details>
+* [5차 스프린트 새로운 기능 도입 회의](https://github.com/woowacourse-teams/2021-botobo/wiki/8%EC%9B%94-3%EC%9D%BC-%ED%9A%8C%EC%9D%98)
 
 ----
 
