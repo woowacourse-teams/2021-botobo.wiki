@@ -1,3 +1,6 @@
+* 개발단계에 반영된 API 명세서는 [여기](https://botobo.r-e.kr/api/docs/index.html)에서 확인하실 수 있습니다.
+* 상용단계에 반영된 API 명세서는 [여기](https://botobo.kro.kr/api/docs/index.html)에서 확인하실 수 있습니다.
+
 ## 로그인
 ## Request
 `POST /api/login`
