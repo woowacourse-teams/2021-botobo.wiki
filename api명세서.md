@@ -2,22 +2,60 @@
 * 상용단계에 반영된 API 명세서는 [여기](https://botobo.kro.kr/api/docs/index.html)에서 확인하실 수 있습니다.
 
 ## 로그인
-## Request
-`POST /api/login`
+### POST /api/login
+#### Request
 ```json
 {
   "code" : "githubCode"
 }
 ```
-## Response
+#### Response
 ```json
 {
   "accessToken" : "botobo.access.token"
 }
 ```
+
+## 내 정보 조회
+### GET /api/users/me
+#### Request
+none
+#### Response
+```json
+{
+   "id": 1,
+   "userName": "joanne",
+   "profileUrl": "~~"
+}
+```
+
+## 프로필 사진 수정
+### POST /api/users/me
+#### Request
+```json
+Content-Type: multipart/form-data
+```
+
+#### Response
+```json
+"profileUrl": "https://xxxxx.cloudfront.net/file"
+```
+
+## 프로필 닉네임 수정 api 
+### PUT /api/users/me
+#### Request
+```json
+"userName": "joanne",
+"profileUrl": "https~~"
+```
+
+#### Response
+noContent
+
 ## 문제집 추가
-### Request
-`POST /api/workbooks` 
+### POST /api/workbooks
+#### Request
+
 ```json
 {
   "name" : "Java 문제집",
@@ -34,7 +72,7 @@
    ]
 }
 ``` 
-### Response
+#### Response
 ```json
 {
   "id" : 1,
@@ -54,9 +92,10 @@
 }
 ```
 ## 문제집 보기
-### Request
-`GET /api/workbooks`  
-### Response
+### GET /api/workbooks
+#### Request 
+none
+#### Response
 ```json
 [
     {
@@ -101,8 +140,9 @@
 ]
 ```
 ## 문제집 수정
-### Request
-`PUT /api/workbooks/{id}` 
+### PUT /api/workbooks/{id}
+#### Request
+ 
 ```json
 {
   "name" : "Java 문제집",
@@ -124,7 +164,7 @@
    ]
 }
 ``` 
-### Response
+#### Response
 ```json
 {
   "id" : 1,
@@ -148,24 +188,27 @@
 }
 ```
 ## 문제집 삭제
-### Request
-`DELETE /api/workbooks/{id}` 
+### DELETE /api/workbooks/{id}
+#### Request
+none
 
-### Response
+#### Response
 
 ## 퀴즈 생성 
-### Request
-`POST /api/quizzes` 
+### POST /api/quizzes
+#### Request
+
 ```json
 {
   "workbookIds": [
     1,
     2,
     3
-  ]
+  ],
+  "count": 10
 }
 ```
-### Response
+#### Response
 ```json
 [
     {
@@ -180,9 +223,10 @@
 ```
 
 ## 비회원 퀴즈 생성
-### Request
-`GET /api/quizzes/guest`
-### Response
+### GET /api/quizzes/guest
+#### Request
+none
+#### Response
 ```
 [
     {
@@ -196,10 +240,11 @@
 ```
 
 
-## 특정 문제집의 모든 카드 모아보기  
-### Request
-`GET /api/workbooks/{id}/cards`
-### Response
+## 특정 문제집의 모든 카드 모아보기 
+### GET /api/workbooks/{id}/cards 
+#### Request
+none
+#### Response
 ```json
 {
   "workbookId": 1,
@@ -218,9 +263,10 @@
 ```
 
 ## 공유 문제집 검색 기능
-### Request
-`GET /api/workbooks/public?search=Javascript`
-### Response
+### GET /api/workbooks/public?search=Javascript
+#### Request
+none
+#### Response
 ```json
 [
     {
@@ -244,9 +290,10 @@
 ```
 
 ## 공유 문제집 상세
-### Request
-`GET /api/workbooks/public/{id}`
-### Response
+### GET /api/workbooks/public/{id}
+#### Request
+none
+#### Response
 ```json
 {
      "workbookId":1,
@@ -269,23 +316,25 @@
 ```
 
 ## 문제집으로 카드 가져가기
-### Request
-`POST api/workbooks/{workbookId}/cards`
+### POST api/workbooks/{workbookId}/cards
+#### Request
+
 ```json
 {
   "cardIds": [1, 2, 3]
 }
 ```
 
-## Response
+#### Response
 HTTP status: 201 created
 Location Header: /api/workbooks/{workbookId}/cards
 
 
 ## 퀴즈 바로풀기
-### Request
-`GET api/quizzes/{workbookId}`
-### Response
+### GET api/quizzes/{workbookId}
+#### Request
+none
+#### Response
 ```json
 [
     {
@@ -300,8 +349,9 @@ Location Header: /api/workbooks/{workbookId}/cards
 ```
 
 ## 카드추가
-### Request
-`POST /api/cards`
+### POST /api/cards
+#### Request
+
 ```json
 {
   "question": "질문",
@@ -309,7 +359,7 @@ Location Header: /api/workbooks/{workbookId}/cards
   "workbookId": 1
 }
 ```
-### Response
+#### Response
 ```json
 {
   "id": 1,
@@ -322,8 +372,9 @@ Location Header: /api/workbooks/{workbookId}/cards
 ```
 
 ## 카드수정
-### Request
-`PUT api/cards/{id}`
+### PUT api/cards/{id}
+#### Request
+
 ```json
 {
   "question": "바뀐 질문",
@@ -334,7 +385,7 @@ Location Header: /api/workbooks/{workbookId}/cards
   "nextQuiz": true
 }
 ```
-### Response
+#### Response
 ```json
 {
   "id": 1,
@@ -348,8 +399,9 @@ Location Header: /api/workbooks/{workbookId}/cards
 ```
 
 ## '또 보기' 카드 등록
-### Request
-`PUT api/cards/next-quiz`
+### PUT api/cards/next-quiz
+#### Request
+
 ```json
 {
   "cardIds": [ 1, 2, 3]
@@ -357,9 +409,13 @@ Location Header: /api/workbooks/{workbookId}/cards
 ```
 
 ## 어드민 - 문제집 추가
-### Request
-`POST /api/admin/workbooks`
-### Response
+### POST /api/admin/workbooks
+#### Request
+```json
+{
+   "name": "문제집 이름"
+}
+#### Response
 ```json
 {
   "id": 1,
@@ -368,9 +424,15 @@ Location Header: /api/workbooks/{workbookId}/cards
 ```
 
 ## 어드민 - 카드추가
-### Request
-`POST /api/admin/cards`
-### Response
+### POST /api/admin/cards
+#### Request
+```json
+{
+  "question": "질문",
+  "workbookId": 1
+}
+```
+#### Response
 ```json
 {
   "id": 1,
@@ -379,9 +441,15 @@ Location Header: /api/workbooks/{workbookId}/cards
 }
 ```
 ## 어드민 - 답변 추가
-### Request
-`POST /admin/answers`
-### Response
+### POST /admin/answers
+#### Request
+```json
+{
+  "content": "답변~",
+  "cardId": 1
+}
+```
+#### Response
 ```json
 {
   "id": 1,
