@@ -56,7 +56,11 @@ VALUE: image.png
 ```
 
 #### Response
-noContent
+```json
+"id": 1,
+"userName": "joanne",
+"profileUrl": "https~~"
+```
 
 ## 문제집 추가
 ### POST /api/workbooks
