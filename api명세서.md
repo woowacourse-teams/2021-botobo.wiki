@@ -32,9 +32,15 @@ none
 ## 프로필 사진 수정
 ### POST /api/users/me
 #### Request
+#### Request
 ```json
 Content-Type: multipart/form-data
+KEY: image
+VALUE: image.png
 ```
+
+![image](https://user-images.githubusercontent.com/48412963/128155944-7364d79b-d502-4397-b5bd-f0487ea5bf3d.png)
+
 
 #### Response
 ```json
