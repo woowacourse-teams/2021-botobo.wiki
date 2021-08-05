@@ -408,7 +408,7 @@ none
 }
 ```
 ## (예정) 문제집 검색
-### GET api/search/workbooks?criteria=date&order=desc&keyword=자바&start=0&size=10
+### GET api/search/workbooks?type=name&criteria=date&order=desc&keyword=자바&start=0&size=10
 ### URI Parameters
 |name|Value|Required|Default|Description|
 |:------:|:------:|:----:|:----:|:-----------:|
