@@ -411,10 +411,10 @@ none
 ### GET api/search/workbooks?type=name&criteria=date&order=desc&keyword=자바&start=0&size=10
 ### URI Parameters
 |name|Value|Required|Default|Description|
-|:------:|:------:|:----:|:----:|:-----------:|
-|type|name,tag,user|false|date|검색 타입|
-|criteria|date,name,count,like|false|date|정렬 기준|
-|order|desc,asc|false|desc|정렬 방법|
+|:------:|:--------:|:----:|:----:|:-----------:|
+|type|name, tag, user|false|date|검색 타입|
+|criteria|date, name, count, like|false|date|정렬 기준|
+|order|desc, asc|false|desc|정렬 방법|
 |keyword|-|true|-|검색어|
 |start|-|false|0|페이징 시작 인덱스|
 |size|-|false|20|가져올 수|
