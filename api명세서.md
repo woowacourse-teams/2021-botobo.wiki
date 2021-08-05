@@ -443,6 +443,38 @@ none
 ]
 ```
 
+## (예정) 연관 유저 검색
+### GET api/search/users?keyword=ggyool
+#### Response
+```json
+[
+  {
+    "id": 1,
+    "name": "ggyool"
+  },
+  {
+    "id": 2,
+    "name": "ggyoolog"
+  }
+]
+```
+
+## (예정) 연관 유저 검색
+### GET api/search/tags?keyword=java
+#### Response
+```json
+[
+  {
+    "id": 1,
+    "name": "java"
+  },
+  {
+    "id": 2,
+    "name": "javascript"
+  }
+]
+```
+
 ## '또 보기' 카드 등록
 ### PUT api/cards/next-quiz
 #### Request
