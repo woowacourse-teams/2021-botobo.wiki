@@ -411,7 +411,7 @@ none
 ### GET api/search/workbooks?criteria=date&order=desc&keyword=자바&start=0&size=10
 ### URI Parameters
 |name|Value|Required|Default|Description|
-|:------:|:------:|:----:|:---_:|:-----------:|
+|:------:|:------:|:----:|:----:|:-----------:|
 |type|name,tag,user|false|date|검색 타입|
 |criteria|date,name,count,like|false|date|정렬 기준|
 |order|desc,asc|false|desc|정렬 방법|
