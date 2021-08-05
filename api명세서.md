@@ -407,6 +407,31 @@ none
   "nextQuiz": true
 }
 ```
+## (예정) 문제집 검색
+### GET api/search/workbooks?criteria=date&order=desc&keyword=자바&start=0&size=10
+### Response
+```json
+[
+    {
+     "id": 1,
+     "name": "workbook",
+     "cardCount": 1,
+     "author": "joanne",
+     "like": 10,
+     "tags": [
+      {
+        "id": 1,
+        "name": "javascript"
+      },
+      {
+        "id": 2,
+        "name": "자바"
+      }
+     ]
+    }
+..
+]
+```
 
 ## '또 보기' 카드 등록
 ### PUT api/cards/next-quiz
