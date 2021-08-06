@@ -31,13 +31,13 @@ none
 ```
 
 ## 프로필 사진 수정
-### POST /api/users/me
+### POST /api/users/profile
 #### Request
 #### Request
 ```json
 Content-Type: multipart/form-data
-KEY: profileImage
-VALUE: image.png
+KEY: profile
+VALUE: 새로운사진.png
 ```
 
 요청 예시 이미지
