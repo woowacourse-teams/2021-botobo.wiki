@@ -412,7 +412,7 @@ none
 ### URI Parameters
 |name|Value|Required|Default|Description|
 |:------:|:--------:|:----:|:----:|:-----------:|
-|type|name, tag, user|false|date|검색 타입|
+|type|name, tag, user|false|name|검색 타입|
 |criteria|date, name, count, like|false|date|정렬 기준|
 |order|desc, asc|false|desc|정렬 방법|
 |keyword|-|true|-|검색어|
