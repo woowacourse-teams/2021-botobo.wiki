@@ -48,7 +48,7 @@ VALUE: image.png
 "profileUrl": "https://xxxxx.cloudfront.net/file"
 ```
 
-## 프로필 닉네임 수정 api 
+## 프로필 수정 api 
 ### PUT /api/users/me/{id}
 #### Request
 ```json
