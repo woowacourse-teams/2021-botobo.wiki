@@ -25,7 +25,8 @@ none
 {
    "id": 1,
    "userName": "joanne",
-   "profileUrl": "~~"
+   "profileUrl": "~~",
+   "bio": ""
 }
 ```
 
@@ -48,18 +49,20 @@ VALUE: image.png
 ```
 
 ## 프로필 닉네임 수정 api 
-### PUT /api/users/me
+### PUT /api/users/me/{id}
 #### Request
 ```json
-"userName": "joanne",
-"profileUrl": "https~~"
+"userName": "수정된 조앤",
+"profileUrl": "여기서는 수정 불가",
+"bio": "수정된 바이오"
 ```
 
 #### Response
 ```json
 "id": 1,
-"userName": "joanne",
-"profileUrl": "https~~"
+"userName": "수정된 조앤",
+"profileUrl": "여기서는 수정 불가",
+"bio": "수정된 바이오"
 ```
 
 ## 문제집 추가
