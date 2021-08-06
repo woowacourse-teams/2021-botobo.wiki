@@ -36,10 +36,11 @@ none
 #### Request
 ```json
 Content-Type: multipart/form-data
-KEY: image
+KEY: profileImage
 VALUE: image.png
 ```
 
+요청 예시 이미지
 ![image](https://user-images.githubusercontent.com/48412963/128155944-7364d79b-d502-4397-b5bd-f0487ea5bf3d.png)
 
 
