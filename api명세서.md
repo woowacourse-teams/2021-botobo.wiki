@@ -93,6 +93,7 @@ VALUE: 새로운사진.png
   "name" : "Java 문제집",
   "opened" : true,
   "cardCount" : 0,
+  "heartCount" : 0,
   "tags": [
       {
         "id": 1,
@@ -116,6 +117,7 @@ none
       "id": 1,
       "name": "Java",
       "cardCount": 20,
+      "heartCount" : 0,
       "opened": true,
       "tags": [
         {
@@ -162,6 +164,7 @@ none
   "name" : "Java 문제집",
   "opened" : true,
   "cardCount" : 0,
+  "heartCount" : 0,
   "tags": [
       {
         "id": 1,
@@ -185,6 +188,7 @@ none
   "name" : "Java 문제집 수정",
   "opened" : false,
   "cardCount" : 0,
+  "heartCount" : 0,
   "tags": [
       {
         "id": 1,
@@ -287,6 +291,7 @@ none
      "id": 1,
      "name": "workbook",
      "cardCount": 1,
+     "heartCount" : 0,
      "author": "joanne",
      "tags": [
       {
@@ -313,6 +318,7 @@ none
      "workbookId":1,
      "workbookName": "workbook",
      "cardCount": 1,
+     "heartCount" : 0,
      "tags": [
       {
         "id":1,
@@ -486,6 +492,17 @@ none
 ```json
 {
   "cardIds": [ 1, 2, 3]
+}
+```
+
+## 문제집 하트 토글
+### PUT api/workbooks/{id}/hearts
+#### Request
+없음
+#### Response
+```json
+{
+  "heart": true
 }
 ```
 
