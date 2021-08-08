@@ -50,7 +50,7 @@ VALUE: 새로운사진.png
 ```
 
 ## 프로필 수정 api 
-### PUT /api/users/me/{id}
+### PUT /api/users/me
 #### Request
 ```json
 "userName": "수정된 조앤",
