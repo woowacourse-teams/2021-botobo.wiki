@@ -16,6 +16,17 @@
 }
 ```
 
+## 유저명 중복 조회
+### POST /api/users/name-check
+#### Request
+{
+  "userName":"중복확인할_이름"
+}
+
+#### Response
+* 성공 - 200 OK
+* 실패 - 409 Conflict
+
 ## 내 정보 조회
 ### GET /api/users/me
 #### Request
