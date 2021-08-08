@@ -438,7 +438,7 @@ none
 ]
 ```
 
-## (예정) 연관 유저 검색
+## 유저 검색 (자동완성)
 ### GET api/search/users?keyword=ggyool
 #### Response
 ```json
@@ -454,7 +454,7 @@ none
 ]
 ```
 
-## (예정) 연관 유저 검색
+## 태그 검색 (자동완성)
 ### GET api/search/tags?keyword=java
 #### Response
 ```json
