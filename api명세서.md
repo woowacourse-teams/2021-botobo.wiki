@@ -437,8 +437,8 @@ none
      "id": 1,
      "name": "workbook",
      "cardCount": 1,
+     "heartCount": 10,
      "author": "joanne",
-     "like": 10,
      "tags": [
       {
         "id": 1,
