@@ -424,7 +424,7 @@ none
 |name|Value|Required|Default|Description|
 |:------:|:--------:|:----:|:----:|:-----------:|
 |type|name, tag, user|false|name|검색 타입|
-|criteria|date, name, count, like|false|date|정렬 기준|
+|criteria|date, name, count, heart|false|date|정렬 기준|
 |order|desc, asc|false|desc|정렬 방법|
 |keyword|-|true|-|검색어|
 |start|-|false|0|페이징 시작 인덱스|
