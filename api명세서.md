@@ -319,6 +319,7 @@ none
      "workbookName": "workbook",
      "cardCount": 1,
      "heartCount" : 0,
+     "heart" : true,
      "tags": [
       {
         "id":1,
