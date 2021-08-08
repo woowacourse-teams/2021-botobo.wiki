@@ -292,34 +292,6 @@ none
 }
 ```
 
-## 공유 문제집 검색 기능
-### GET /api/workbooks/public?search=Javascript
-#### Request
-none
-#### Response
-```json
-[
-    {
-     "id": 1,
-     "name": "workbook",
-     "cardCount": 1,
-     "heartCount" : 0,
-     "author": "joanne",
-     "tags": [
-      {
-        "id": 1,
-        "name": "javascript"
-      },
-      {
-        "id": 2,
-        "name": "자바"
-      }
-     ]
-    }
-..
-]
-```
-
 ## 공유 문제집 상세
 ### GET /api/workbooks/public/{id}
 #### Request
