@@ -2,7 +2,12 @@
 * 상용단계에 반영된 API 명세서는 [여기](https://botobo.kro.kr/api/docs/index.html)에서 확인하실 수 있습니다.
 
 ## 로그인
-### POST /api/login
+### POST /api/login/{socialType}
+### Path Parameter
+|name|Description|
+|:------:|:-----------:|
+|socialType|소셜 로그인 종류 (github, google)|
+
 #### Request
 ```json
 {
