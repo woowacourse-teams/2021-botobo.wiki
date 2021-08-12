@@ -178,8 +178,8 @@ none
  
 ```json
 {
-  "name" : "Java 문제집",
-  "opened" : true,
+  "name" : "Java 문제집 수정",
+  "opened" : false,
   "cardCount" : 0,
   "heartCount" : 0,
   "tags": [
