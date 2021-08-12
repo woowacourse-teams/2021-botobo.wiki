@@ -290,7 +290,9 @@ none
       "question": "Spring의 IoC에 대해 설명해주세요",
       "answer": "답변은 ~",
       "isBookmark": true,
-      "encounterCount": 3
+      "encounterCount": 3,
+      "bookmark" : true,
+      "nextQuiz" : false
     },
     ...
   ]
