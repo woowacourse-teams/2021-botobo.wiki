@@ -70,7 +70,7 @@ VALUE: 새로운사진.png
 ### PUT /api/users/me/{id}
 #### Request
 ```json
-"userName": "수정된 조앤",
+"userName": "수정된조앤",
 "profileUrl": "여기서는 수정 불가",
 "bio": "수정된 바이오"
 ```
@@ -78,7 +78,7 @@ VALUE: 새로운사진.png
 #### Response
 ```json
 "id": 1,
-"userName": "수정된 조앤",
+"userName": "수정된조앤",
 "profileUrl": "여기서는 수정 불가",
 "bio": "수정된 바이오"
 ```
