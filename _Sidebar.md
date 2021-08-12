@@ -44,7 +44,7 @@
 
 ### Documents 📃
 - [API 명세서](https://github.com/woowacourse-teams/2021-botobo/wiki/api명세서)
-- [에러코드표] (https://github.com/woowacourse-teams/2021-botobo/wiki/%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-%ED%91%9C)
+- [에러코드표](https://github.com/woowacourse-teams/2021-botobo/wiki/%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C-%ED%91%9C)
 - [Table 명세서](https://github.com/woowacourse-teams/2021-botobo/wiki/Table-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [Dummy Data](https://github.com/woowacourse-teams/2021-botobo/wiki/%EB%8D%94%EB%AF%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B9%99)
 
