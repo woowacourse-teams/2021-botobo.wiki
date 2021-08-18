@@ -80,10 +80,8 @@ test {
     finalizedBy 'jacocoTestReport'
 }
 ```
-테스트가 테스트가 실행될 때 `jacoco`설정을 명시한다. 명시하지 않으면 아래와 같은 디폴트 값이 설정된다. 그리고 `finalizedBy 'jacocoTestReport'` 를 추가하여 `test` 태스크 이후 `jacocoTestReport` 태스크가 실행되도록 한다.
+테스트가 테스트가 실행될 때 `jacoco`설정을 명시한다. 우리 프로젝트에서는 커버리지 결과 데이터를 저장할 경로를 지정하는 설정을 명시했다. 그리고 `finalizedBy 'jacocoTestReport'` 를 추가하여 `test` 태스크 이후 `jacocoTestReport` 태스크가 실행되도록 한다. 명시하지 않은 설정들은 아래와 같은 디폴트 값이 들어간다.
 ```groovy
-test {
-  jacoco {
     enabled = true
     destinationFile = file("$buildDir/jacoco/$.exec")
     includes = []
@@ -97,22 +95,22 @@ test {
     address = "localhost"
     port = 6300
     jmx = false
-  }
-}
 ```
 
 ### 4. jacocoTestReport
 ```groovy
 jacocoTestReport {
     reports {
-        html.enabled true // (1)
-        xml.enabled true // (2)
+        html.enabled true
+        xml.enabled true
         csv.enabled false
     }
     finalizedBy 'jacocoTestCoverageVerification'
 }
 ```
+해당 태스크를 이용하여 커버리지 결과를 저장할 방식을 정할 수 있다. 개발자가 보기 쉬운 형태인 html 형태와 소나큐브에 전송하기 위한 xml 형태로 저장되도록 했고, `finalizedBy 'jacocoTestCoverageVerification'`을 추가해서 해당 태스크 이후 실행될 태스크를 명시했다.
 
+### 5. jacocoTestCoverageVerification
 ```groovy
 jacocoTestCoverageVerification {
     violationRules {
@@ -143,6 +141,9 @@ jacocoTestCoverageVerification {
     }
 }
 ```
+해당 태스크를 이용하여 커버리지 기준을 세우고, 코드가 그 커버리지를 만족하는지 확인할 수 있다.
+
+
 자코코 설정에 대한 정보는 [이 곳](https://techblog.woowahan.com/2661/)을 참고했다.
 
 ```groovy
