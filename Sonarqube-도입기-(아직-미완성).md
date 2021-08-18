@@ -38,7 +38,7 @@ Gradle 프로젝트에서 방금 만든 소나큐브 서버에 접근할 수 있
 ![create token1](https://user-images.githubusercontent.com/48251668/129866075-4aadac4e-eef9-4606-bc24-db7b6e8cdce1.png)
 생성한 토큰은 안전한 곳에 저장한다.
 ![create token2](https://user-images.githubusercontent.com/48251668/129866082-537bc4dc-697c-4112-b971-7ddeafbfdaf6.png)
-위의 사진에서 보이는 것처럼 토큰 생성 외에도 계정 비밀번호를 이곳에서 변경할 수 있다. 모두 완료 했으면 다시 소나큐브 메인 화면으로 돌아와 프로젝트를 생성한다.
+모두 완료 했으면 다시 소나큐브 메인 화면으로 돌아와 프로젝트를 생성한다.
 ```text
 Create Project -> manually -> 프로젝트 이름 및 Project Key 입력
 ```
