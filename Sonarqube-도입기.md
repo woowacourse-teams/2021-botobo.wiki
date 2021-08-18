@@ -111,6 +111,8 @@ jacocoTestReport {
 해당 태스크를 이용하여 커버리지 결과를 저장할 방식을 정할 수 있다. 개발자가 보기 쉬운 형태인 html 형태와 소나큐브에 전송하기 위한 xml 형태로 저장되도록 했고, `finalizedBy 'jacocoTestCoverageVerification'`을 추가해서 해당 태스크 이후 실행될 태스크를 명시했다.
 
 ### 5. jacocoTestCoverageVerification
+해당 태스크를 이용하여 커버리지 기준을 세우고, 코드가 그 커버리지를 만족하는지 확인할 수 있다.
+
 ```groovy
 jacocoTestCoverageVerification {
     violationRules {
@@ -141,8 +143,6 @@ jacocoTestCoverageVerification {
     }
 }
 ```
-해당 태스크를 이용하여 커버리지 기준을 세우고, 코드가 그 커버리지를 만족하는지 확인할 수 있다.
-
 
 자코코 설정에 대한 정보는 [이 곳](https://techblog.woowahan.com/2661/)을 참고했다.
 
@@ -163,6 +163,18 @@ sonarqube {
                 "**/dto/**, " +
                 "**/DataLoader.java, " +
                 "**/BotoboApplication.java"
+    }
+}
+```
+
+```pipeline
+stage('SonarQube Analysis') {
+    steps {
+        withSonarQubeEnv(credentialsId: 'sonar_jenkins', installationName: 'botobo-develop') {
+            dir('backend') {
+                sh "./gradlew sonarqube"   
+            }
+        }
     }
 }
 ```
