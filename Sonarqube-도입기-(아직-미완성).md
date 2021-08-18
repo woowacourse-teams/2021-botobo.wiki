@@ -35,12 +35,15 @@ Gradle 프로젝트에서 방금 만든 소나큐브 서버에 접근할 수 있
 우측 상단의 프로필 -> My Account -> Security -> 토큰 이름 입력 -> Generate
 ```
 ![profile my account image](https://user-images.githubusercontent.com/48251668/129860696-65dd7f6c-440d-44ce-9245-51ecad965b30.png)
-
-생성한 토큰을 안전한 곳에 저장한 다음, 다시 소나큐브 메인 화면으로 돌아와 프로젝트를 생성한다.
+![create token1](https://user-images.githubusercontent.com/48251668/129866075-4aadac4e-eef9-4606-bc24-db7b6e8cdce1.png)
+생성한 토큰은 안전한 곳에 저장한다.
+![create token2](https://user-images.githubusercontent.com/48251668/129866082-537bc4dc-697c-4112-b971-7ddeafbfdaf6.png)
+위의 사진에서 보이는 것처럼 토큰 생성 외에도 계정 비밀번호를 이곳에서 변경할 수 있다. 모두 완료 했으면 다시 소나큐브 메인 화면으로 돌아와 프로젝트를 생성한다.
 ```text
 Create Project -> manually -> 프로젝트 이름 및 Project Key 입력
 ```
-
+![sonarqube create project1](https://user-images.githubusercontent.com/48251668/129866552-3227a918-1f5e-418f-b583-84c363eb6d01.png)
+![sonarqube create project2](https://user-images.githubusercontent.com/48251668/129866635-0520afbe-793d-4279-8054-545767307254.png)
 여기서 Project Key는 우리 Gradle 에서 소나큐브 서버에 연결할 때 해당 소스코드가 어떤 프로젝트와 관련된 것인지 명시할 때 쓰인다.
 
 ## build.gradle 설정
@@ -69,6 +72,7 @@ jacoco {
 플러그인에 자코코를 추가했다면 이제 자코코 툴 버전을 명시한다. `0.8.0` 버전 이상을 사용하는 것이 권장되는데, [롬복 생성 코드에 대한 커버리지를 제외하기 위해서다.](https://www.rainerhahnekamp.com/en/ignoring-lombok-code-in-jacoco/) 일단 `build.gradle` 설정을 다 끝내고 롬복 관련 설정을 마무리 짓도록 한다.
 
 이제 `jacocoTestCoverageVerification`과 `jacocoTestReport`를 사용할 수 있다.
+![gradle jacoco tasks](https://user-images.githubusercontent.com/48251668/129871516-adde5cb4-edbe-4d13-9e21-478301c5e25f.png)
 
 ### 3. test
 ```groovy
@@ -177,6 +181,10 @@ ip 주소나 토큰과 같은 민감한 정보는 젠킨스 서버의 환경변�
 
 ### 7. 롬복 설정
 롬복으로 생성된 코드에 대한 커버리지는 제외하고 싶다. 백엔드 프로젝트의 root 디렉토리에 설정파일을 하나 추가해주면 된다.
+![lombok config](https://user-images.githubusercontent.com/48251668/129871436-7a988ecd-f75f-45ff-b562-50887a238317.png)
+```text
+lombok.addLombokGeneratedAnnotation = true
+```
 
 ## 젠킨스 파이프라인
 이제 젠킨스가 프로젝트를 테스트하고 빌드할 때 소나큐브에서 정적 분석 리포트를 만들도록 해야한다. 미리 만들어놓은 파이프라인에 아래의 스테이지를 추가하면 된다.
@@ -191,3 +199,4 @@ stage('SonarQube Analysis') {
     }
 }
 ```
+![jenkins sonarqube](https://user-images.githubusercontent.com/48251668/129880636-c7d8d383-3e72-4229-9a2a-c1f16b84d8e6.png)
