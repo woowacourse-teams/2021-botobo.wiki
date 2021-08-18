@@ -31,10 +31,10 @@ docker run -d --name sonarqube -p 9000:9000 sonarqube
 
 ## 토큰 및 프로젝트 생성
 Gradle 프로젝트에서 방금 만든 소나큐브 서버에 접근할 수 있도록 토큰을 생성한다.
+![profile my account image](https://user-images.githubusercontent.com/48251668/129860696-65dd7f6c-440d-44ce-9245-51ecad965b30.png)
 ```text
 우측 상단의 프로필 -> My Account -> Security -> 토큰 이름 입력 -> Generate
 ```
-![profile my account image](https://user-images.githubusercontent.com/48251668/129860696-65dd7f6c-440d-44ce-9245-51ecad965b30.png)
 ![create token1](https://user-images.githubusercontent.com/48251668/129866075-4aadac4e-eef9-4606-bc24-db7b6e8cdce1.png)
 생성한 토큰은 안전한 곳에 저장한다.
 ![create token2](https://user-images.githubusercontent.com/48251668/129866082-537bc4dc-697c-4112-b971-7ddeafbfdaf6.png)
