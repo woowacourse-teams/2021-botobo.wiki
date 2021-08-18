@@ -25,4 +25,13 @@ docker run -d --name sonarqube -p 9000:9000 sonarqube
 ```
 * 도커를 이용하여 EC2에 소나큐브를 설치했다.
 * 참고로 소나큐브는 [일부 기능만 무료로 제공한다.](https://www.sonarqube.org/downloads/) 그래서 어떤 에디션의 소나큐브를 다운받을지 선택해야 하는데, 도커에서도 [에디션을 골라서 이미지를 받아올 수 있다](https://www.sonarqube.org/features/deployment/). 위의 커맨드를 실행하면 `Community Edition`, `Developer Edition`, 그리고 `Enterprise Edition`이 모두 포함된 이미지를 pull한 뒤 컨테이너를 생성한다.
-* 컨테이너가 생성되면 `[EC2 public ip]:9000`을 통해 소나큐브에 접속할 수 있다. 로그인을 해야하는데, `login`에 `admin`, `password`에도 `admin`을 입력하면 된다.
+* 컨테이너가 생성되면 `[EC2 public ip]:9000`을 통해 소나큐브에 접속할 수 있다. 로그인을 해야하는데, 기본 계정은 다음과 같다.
+    * `login` = `admin`
+    * `password` = `admin`
+
+# 소나큐브 프로젝트 생성
+이제 우리 프로젝트의 소스코드를 분석하고 정적 분석 리포트를 만들어야 한다.
+![profile my account image](https://user-images.githubusercontent.com/48251668/129860696-65dd7f6c-440d-44ce-9245-51ecad965b30.png)
+```text
+우측 상단의 프로필 -> My Account -> Security
+```
