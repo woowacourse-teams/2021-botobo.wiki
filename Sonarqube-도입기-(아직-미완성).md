@@ -31,18 +31,18 @@ docker run -d --name sonarqube -p 9000:9000 sonarqube
 
 ## 토큰 및 프로젝트 생성
 Gradle 프로젝트에서 방금 만든 소나큐브 서버에 접근할 수 있도록 토큰을 생성한다.
-![profile my account image](https://user-images.githubusercontent.com/48251668/129860696-65dd7f6c-440d-44ce-9245-51ecad965b30.png)
 ```text
 우측 상단의 프로필 -> My Account -> Security -> 토큰 이름 입력 -> Generate
 ```
+![profile my account image](https://user-images.githubusercontent.com/48251668/129860696-65dd7f6c-440d-44ce-9245-51ecad965b30.png)
 ![create token1](https://user-images.githubusercontent.com/48251668/129866075-4aadac4e-eef9-4606-bc24-db7b6e8cdce1.png)
 생성한 토큰은 안전한 곳에 저장한다.
 ![create token2](https://user-images.githubusercontent.com/48251668/129866082-537bc4dc-697c-4112-b971-7ddeafbfdaf6.png)
 모두 완료 했으면 다시 소나큐브 메인 화면으로 돌아와 프로젝트를 생성한다.
+![sonarqube create project1](https://user-images.githubusercontent.com/48251668/129866552-3227a918-1f5e-418f-b583-84c363eb6d01.png)
 ```text
 Create Project -> manually -> 프로젝트 이름 및 Project Key 입력
 ```
-![sonarqube create project1](https://user-images.githubusercontent.com/48251668/129866552-3227a918-1f5e-418f-b583-84c363eb6d01.png)
 ![sonarqube create project2](https://user-images.githubusercontent.com/48251668/129866635-0520afbe-793d-4279-8054-545767307254.png)
 여기서 Project Key는 우리 Gradle 에서 소나큐브 서버에 연결할 때 해당 소스코드가 어떤 프로젝트와 관련된 것인지 명시할 때 쓰인다.
 
