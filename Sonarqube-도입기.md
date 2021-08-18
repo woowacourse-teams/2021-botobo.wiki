@@ -121,12 +121,14 @@ jacocoTestCoverageVerification {
             element = 'CLASS'
 
             limit {
+                // 분기에 대한 커버리지 기준 : 최소 80%
                 counter = 'BRANCH'
                 value = 'COVEREDRATIO'
                 minimum = 0.80
             }
 
             limit {
+                // 코드 라인에 대한 커버리지 기준 : 최소 80%
                 counter = 'LINE'
                 value = 'COVEREDRATIO'
                 minimum = 0.80
@@ -146,10 +148,15 @@ jacocoTestCoverageVerification {
 
 자코코 설정에 대한 정보는 [이 곳](https://techblog.woowahan.com/2661/)을 참고했다.
 
+### 6. sonarqube
+`build.gradle` 파일에 소나큐브 관련 설정도 추가한다.
 ```groovy
 sonarqube {
     properties {
+        // 소나큐브 프로젝트 생성할 때 만들었던 프로젝트 키
         property "sonar.projectKey", "botobo-develop"
+
+        // 
         property "sonar.host.url", System.getenv('SONAR_URL')
         property "sonar.login", System.getenv('SONAR_LOGIN')
         property "sonar.language", "java"
@@ -166,6 +173,7 @@ sonarqube {
     }
 }
 ```
+ip 주소나 토큰과 같은 민감한 정보는 젠킨스 서버의 환경변수에 값을 등록한 뒤 `System.getenv`를 이용하여 사용하도록 했다.
 
 ```pipeline
 stage('SonarQube Analysis') {
