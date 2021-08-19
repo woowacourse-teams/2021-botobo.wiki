@@ -202,5 +202,7 @@ stage('SonarQube Analysis') {
     }
 }
 ```
-![jenkins sonarqube](https://user-images.githubusercontent.com/48251668/129880636-c7d8d383-3e72-4229-9a2a-c1f16b84d8e6.png)
 그리고 젠킨스에서 새로운 빌드를 실행하면 소나큐브 단계가 포함되는 것을 볼 수 있다.
+![jenkins sonarqube](https://user-images.githubusercontent.com/48251668/129880636-c7d8d383-3e72-4229-9a2a-c1f16b84d8e6.png)
+소나큐브에서 해당 프로젝트 페이지에 들어가보면 리포트가 생성된 것을 볼 수 있다. 이 곳에서 현재 프로젝트에 어떤 취약점이 있는지, 개선할 수 있는 부분이 있는지, 그리고 중복되는 코드가 있는지와 같은 정보를 확인할 수 있다.
+![sonarqube report](https://user-images.githubusercontent.com/48251668/129994650-522bdaf6-2d2b-4244-a26a-7570dab229d6.png)
