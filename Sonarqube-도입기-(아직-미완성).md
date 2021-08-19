@@ -122,6 +122,7 @@ jacocoTestCoverageVerification {
     violationRules {
         rule {
             enabled = true
+            // 아래의 커버리지 기준을 클래스 단위로 검사하겠다는 설정
             element = 'CLASS'
 
             limit {
@@ -138,6 +139,7 @@ jacocoTestCoverageVerification {
                 minimum = 0.80
             }
 
+            // 커버리지 기준을 만족하는지 검사할 때 제외할 패키지
             excludes = [
                     'botobo.core.infrastructure.**',
                     'botobo.core.exception.**',
@@ -159,9 +161,9 @@ sonarqube {
     properties {
         // 소나큐브 프로젝트 생성할 때 만들었던 프로젝트 키
         property "sonar.projectKey", "botobo-develop"
-
-        // 
+        // 소나큐브가 실행되고 있는 인스턴스의 public ip
         property "sonar.host.url", System.getenv('SONAR_URL')
+        // 소나큐브에서 만든 토큰
         property "sonar.login", System.getenv('SONAR_LOGIN')
         property "sonar.language", "java"
         property "sonar.binaries", "$buildDir/classes"
@@ -170,6 +172,7 @@ sonarqube {
         property "sonar.junit.reportsPath", "$buildDir/test-reports"
         property "sonar.java.coveragePlugin", "jacoco"
         property "sonar.coverage.jacoco.reportPaths", "$buildDir/jacoco/jacoco.exec"
+        // 소나큐브에서 볼 리포트에서 제외하고 싶은 디렉토리
         property "sonar.exclusions", "**/exception/**, " +
                 "**/dto/**, " +
                 "**/DataLoader.java, " +
@@ -180,7 +183,7 @@ sonarqube {
 ip 주소나 토큰과 같은 민감한 정보는 젠킨스 서버의 환경변수에 값을 등록한 뒤 `System.getenv`를 이용하여 사용하도록 했다.
 
 ### 7. 롬복 설정
-롬복으로 생성된 코드에 대한 커버리지는 제외하고 싶다. 백엔드 프로젝트의 root 디렉토리에 설정파일을 하나 추가해주면 된다.
+롬복으로 생성된 코드에 대한 커버리지는 제외하고 싶다면 백엔드 프로젝트의 root 디렉토리에 설정파일을 하나 추가해주면 된다.
 ![lombok config](https://user-images.githubusercontent.com/48251668/129871436-7a988ecd-f75f-45ff-b562-50887a238317.png)
 ```text
 lombok.addLombokGeneratedAnnotation = true
@@ -200,3 +203,4 @@ stage('SonarQube Analysis') {
 }
 ```
 ![jenkins sonarqube](https://user-images.githubusercontent.com/48251668/129880636-c7d8d383-3e72-4229-9a2a-c1f16b84d8e6.png)
+그리고 젠킨스에서 새로운 빌드를 실행하면 소나큐브 단계가 포함되는 것을 볼 수 있다.
