@@ -1,1 +1,1 @@
-#### Copyright © 2021 WoowaCourse Level3 Project botobo 👀 &emsp;
+#### Copyright © 2021 WoowaCourse Level3 Project botobo 🐸 &emsp;
