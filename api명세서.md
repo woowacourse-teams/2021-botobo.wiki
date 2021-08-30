@@ -444,9 +444,26 @@ none
 ..
 ]
 ```
+## 검색어에 해당하는 문제집의 태그 가져오는 api (필터)
+### GET api/tags?workbook=검색어
+#### Response
+```json
+```json
+[
+  {
+    "id": 1,
+    "name": "java"
+  },
+  {
+    "id": 2,
+    "name": "javascript"
+  }
+]
+```
+```
 
-## 유저 검색 (자동완성)
-### GET api/search/users?keyword=ggyool
+## 검색어에 해당하는 문제집의 작성자 가져오는 api (필터)
+### GET api/users?workbook=검색어
 #### Response
 ```json
 [
@@ -461,7 +478,9 @@ none
 ]
 ```
 
-## 태그 검색 (자동완성)
+
+
+## 검색어 추천용 태그 검색 api (자동완성)
 ### GET api/search/tags?keyword=java
 #### Response
 ```json
