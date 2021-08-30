@@ -434,7 +434,8 @@ none
 |criteria|date, name, count, heart|false|date|정렬 기준|
 |order|desc, asc|false|desc|정렬 방법|
 |keyword|-|true|-|검색어|
-|tags|
+|tags|tag id|false|-|태그 필터|
+|users|user id|false|-|유저 필터|
 |start|-|false|0|페이징 시작 인덱스|
 |size|-|false|20|가져올 수|
 
