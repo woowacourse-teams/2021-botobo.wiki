@@ -63,6 +63,8 @@
 
 * [5차 스프린트 새로운 기능 도입 회의](https://github.com/woowacourse-teams/2021-botobo/wiki/8%EC%9B%94-3%EC%9D%BC-%ED%9A%8C%EC%9D%98)
 
+* [Lv4. 1차 새로운 기능 도입 회의](https://github.com/woowacourse-teams/2021-botobo/wiki/8%EC%9B%94-30%EC%9D%BC-%ED%9A%8C%EC%9D%98)
+
 ----
 
 ### 회고 👥
