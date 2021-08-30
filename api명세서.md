@@ -409,15 +409,32 @@ none
   "nextQuiz": true
 }
 ```
-## 문제집 검색
-### GET api/search/workbooks?type=name&criteria=date&order=desc&keyword=자바&start=0&size=10
+## 문제집 검색 
+## 문제집명만 검색
+### GET api/search/workbooks?keyword=JAVA
+### GET api/search/workbooks?keyword=자바 도커
+
+자바 도커 
+자바
+도커
+
+## 문제집명 JAVA와 태그 필터링
+### GET api/search/workbooks?keyword=JAVA&tags=1
+### GET api/search/workbooks?keyword=JAVA&tags=1,2,3
+
+## 문제집명 JAVA와 태그와 작성자 필터링
+### GET api/search/workbooks?keyword=JAVA&tags=1&users=1
+
+## 문제집 검색 및 정렬
+### GET api/search/workbooks?keyword=JAVA&tags=1&users=1&criteria=date&order=desc&start=0&size=10
+
 ### URI Parameters
 |name|Value|Required|Default|Description|
 |:------:|:--------:|:----:|:----:|:-----------:|
-|type|name, tag, user|false|name|검색 타입|
 |criteria|date, name, count, heart|false|date|정렬 기준|
 |order|desc, asc|false|desc|정렬 방법|
 |keyword|-|true|-|검색어|
+|tags|
 |start|-|false|0|페이징 시작 인덱스|
 |size|-|false|20|가져올 수|
 
