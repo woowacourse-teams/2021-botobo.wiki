@@ -125,11 +125,11 @@ VALUE: 새로운사진.png
 ```
 
 ## 다양한 문제집 보러가기
-공개 문제집 / 랜덤 
-### GET /api/workbooks/public?start=0&size=20
+### GET /api/workbooks/public
 ### Request
 none
 ### Response
+최대 100개의 응답
 ```json
 [
     {
