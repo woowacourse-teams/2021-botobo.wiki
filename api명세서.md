@@ -135,18 +135,8 @@ none
     {
      "id": 1,
      "name": "workbook",
-     "author": "joanne",
-     "tags": [
-      {
-        "id": 1,
-        "name": "javascript"
-      },
-      {
-        "id": 2,
-        "name": "자바"
-      }
-     ]
-    }
+     "author": "joanne"
+    },
 ..
 ]
 ```
