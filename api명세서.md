@@ -123,7 +123,35 @@ VALUE: 새로운사진.png
    ]
 }
 ```
-## 문제집 보기
+
+## 다양한 문제집 보러가기
+공개 문제집 / 랜덤 
+### GET /api/workbooks/public?start=0&size=20
+### Request
+none
+### Response
+```json
+[
+    {
+     "id": 1,
+     "name": "workbook",
+     "author": "joanne",
+     "tags": [
+      {
+        "id": 1,
+        "name": "javascript"
+      },
+      {
+        "id": 2,
+        "name": "자바"
+      }
+     ]
+    }
+..
+]
+```
+
+## 로그인한 유저의 문제집 보기
 ### GET /api/workbooks
 #### Request 
 none
