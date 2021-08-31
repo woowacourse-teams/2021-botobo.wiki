@@ -135,7 +135,8 @@ none
     {
      "id": 1,
      "name": "workbook",
-     "author": "joanne"
+     "author": "joanne",
+     "cardCount": 1
     },
 ..
 ]
