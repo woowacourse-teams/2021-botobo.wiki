@@ -70,3 +70,23 @@ $ sudo service mysqld restart
 
 ## mysqldump를 사용하여 데이터 전달하기
 Master 데이터베이스에 이미 데이터들이 있는 상태이기 때문에 mysqldump를 이용해서 Slave로 옮겨줘야한다.
+
+**1. Master 인스턴스 - 덤프 파일 만들기**
+```shell
+$ sudo mysqldump -u root -p --databases botobo > dumpbotobo.sql
+```
+botobo: 데이터베이스명<br>
+dumpbotobo.sql: 파일 이름<br><br>
+**2. Master -> Slave 로 dump 파일 전송**
+만약, scp가 안 먹히면 접속할 권한이 없는 거니까 뚤어주기
+```shell
+$ scp /home/ubuntu/dumpbotobo.sql  ubuntu@[slave-ip]:/home/ubuntu/.
+```
+3. Slave 로 접속 -> mysql 접속 -> 원하는 이름으로 데이터베이스 만들기
+```shell
+[mysql] CREATE DATABASE [데이터베이스 이름] DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+```
+4. Slave 에 dump 파일 실행하고 확인하면 데이터가 옮겨져 있을거임
+```shell
+$ sudo mysql -u root -p [데이터베이스 이름] < dumpbotobo.sql
+```
