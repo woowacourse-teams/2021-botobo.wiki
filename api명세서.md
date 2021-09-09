@@ -445,13 +445,12 @@ none
 ### GET api/search/workbooks?keyword=JAVA&tags=1&users=1
 
 ## 문제집 검색 및 정렬
-### GET api/search/workbooks?keyword=JAVA&tags=1&users=1&criteria=date&order=desc&start=0&size=10
+### GET api/search/workbooks?keyword=JAVA&tags=1&users=1&criteria=date&start=0&size=10
 
 ### URI Parameters
 |name|Value|Required|Default|Description|
 |:------:|:--------:|:----:|:----:|:-----------:|
 |criteria|date, name, count, heart|false|date|정렬 기준|
-|order|desc, asc|false|desc|정렬 방법|
 |keyword|-|true|-|검색어|
 |tags|tag id|false|-|태그 필터|
 |users|user id|false|-|유저 필터|
