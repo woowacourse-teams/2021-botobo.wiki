@@ -52,7 +52,7 @@ expire_logs_days = 30
 mysql-bin: binary log의 파일명<br>
 server-id: master와 slave의 값만 다르면 됨, 아무 숫자나 사용 가능<br>
 binlog_format: 유형을 선택한다(STATEMENT, ROW, MIXED 중 선택)<br>
-expire_logs_days: 보관기간 설정<br>
+expire_logs_days: 보관기간 설정<br><br>
 **2. maria db 재시작**
 ```shell
 $ sudo service mysqld restart
