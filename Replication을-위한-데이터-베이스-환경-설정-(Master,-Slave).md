@@ -82,11 +82,11 @@ dumpbotobo.sql: 파일 이름<br><br>
 ```shell
 $ scp /home/ubuntu/dumpbotobo.sql ubuntu@[slave-ip]:/home/ubuntu/.
 ```
-3. Slave 로 접속 -> mysql 접속 -> 데이터베이스 생성
+**3. Slave 로 접속 -> mysql 접속 -> 데이터베이스 생성**
 ```shell
 [mysql] CREATE DATABASE botobo DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
 ```
-4. Slave 에 dump 파일 실행하고 확인하면 데이터가 옮겨져 있을거임
+**4. Slave 에 dump 파일 실행하고 확인하면 데이터가 옮겨져 있을거임**
 ```shell
 $ sudo mysql -u root -p botobo < dumpbotobo.sql
 ```
