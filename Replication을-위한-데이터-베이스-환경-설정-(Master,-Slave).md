@@ -117,10 +117,9 @@ $ sudo service mysqld restart
 master_host='[masester 아이피]', 
 master_user='이전에 만든 Slave 접속용 유저',
 master_password='비밀번호', 
-master_log_file='binary log 파일명',
-master_log_pos='binary log 위치';
+master_log_file='[binary log 파일명]',
+master_log_pos=[binary log 위치];
 ```
-bin.000001', master_log_pos=328;
 **5. 실행**
 [mysql] start slave;
 **6. Slave 상태 확인**
