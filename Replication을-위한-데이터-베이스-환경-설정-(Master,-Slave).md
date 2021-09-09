@@ -56,6 +56,7 @@ expire_logs_days: 보관기간 설정<br><br>
 **2. maria db 재시작**
 ```shell
 $ sudo service mysqld restart
+```
 **3. mysql 접속**
 **4. Slave에서 접속할 계정 생성**
 ```shell
