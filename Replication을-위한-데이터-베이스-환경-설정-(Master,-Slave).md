@@ -1,6 +1,6 @@
-## SLAVE 인스턴스에 데이터베이스 설치하기
+## Slave 인스턴스에 데이터베이스 설치하기
 
-MASTER 데이터베이스인 main-db의 maria db 버전
+Master 데이터베이스인 main-db의 maria db 버전
 이 버전과 같거나 높은 버전의 maria db를 SLAVE 데이터베이스를 설치해야한다.
 ```shell
 $ mysql --version
@@ -35,3 +35,37 @@ $ sudo mysql -u root
 [mysql]> update user set plugin='mysql_native_password' where user='root';
 [mysql]> flush privileges;
 ```
+
+## Master 인스턴스 설정하기
+
+1. my.cnf 에 아래 설정을 추가한다.
+```shell
+$ sudo vi /etc/mysql/my.cnf
+```
+```shell
+[mysqld]
+log-bin = mysql-bin
+server-id = 1
+binlog_format = row
+expire_logs_days = 30
+```
+mysql-bin: binary log의 파일명
+server-id: master와 slave의 값만 다르면 됨, 아무 숫자나 사용 가능
+binlog_format: 유형을 선택한다(STATEMENT, ROW, MIXED 중 선택)
+expire_logs_days: 보관기간 설정
+2. maria db 재시작
+```shell
+$ sudo service mysqld restart
+3. mysql 접속
+4. Slave에서 접속할 계정 생성
+```shell
+[mysql] grant replication slave on *.* to 'slave_db'@'%' identified by '비밀번호!';
+```
+5. binary log 파일명과 위치를 기억해두기 (주의. DB 재시작시 File과 Position 변경 가능성 있음)
+```shell
+[mysql] show master status;
+```
+#### 이미지 넣기
+
+## mysqldump를 사용하여 데이터 전달하기
+Master 데이터베이스에 이미 데이터들이 있는 상태이기 때문에 mysqldump를 이용해서 Slave로 옮겨줘야한다.
