@@ -114,7 +114,7 @@ $ sudo service mysqld restart
 **4. Master와 연동 설정**
 ```shell
 [mysql] change master to 
-master_host='[masester 아이피]', 
+master_host='[masster 아이피]', 
 master_user='이전에 만든 Slave 접속용 유저',
 master_password='비밀번호', 
 master_log_file='[binary log 파일명]',
