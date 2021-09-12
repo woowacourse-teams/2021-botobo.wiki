@@ -121,6 +121,6 @@ master_log_file='[binary log 파일명]',
 master_log_pos=[binary log 위치];
 ```
 **5. 실행**
-```[mysql] start slave;```
+```[mysql] start slave;``` <br>
 **6. Slave 상태 확인**
 ```[mysql] show slave status;```
