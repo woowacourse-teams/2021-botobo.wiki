@@ -127,7 +127,7 @@ master_log_pos=[binary log 위치];
 
 ### debugging
 master 쪽
-$ netstat -nap | grep 포트번호
+$ netstat -nap | grep 3306
 
 slave 쪽
 stop slave; reset slave all;
