@@ -124,3 +124,10 @@ master_log_pos=[binary log 위치];
 ```[mysql] start slave;``` <br>
 **6. Slave 상태 확인**
 ```[mysql] show slave status;```
+
+### debugging
+master 쪽
+$ netstat -nap | grep 포트번호
+
+slave 쪽
+stop slave; reset slave all;
