@@ -129,5 +129,9 @@ master_log_pos=[binary log 위치];
 master 쪽
 $ netstat -nap | grep 3306
 
+vi /etc/mysql/mariadb.conf.d/50-server.cnf 
+bind-address: 0.0.0.0
+
+
 slave 쪽
 stop slave; reset slave all;
