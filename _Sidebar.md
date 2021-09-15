@@ -7,7 +7,7 @@
 ### 기획서 📌
 <div markdown="1">
    <ul>
-      <li> <a href="https://github.com/seovalue/a-piece-of-cake/wiki/%EB%B3%B4%EB%98%90%EB%B3%B4-%EA%B8%B0%ED%9A%8D%EC%84%9C">기획서 🗒</a> </li>
+      <li> <a href="https://github.com/woowacourse-teams/2021-botobo/wiki/%EB%B3%B4%EB%98%90%EB%B3%B4-%EA%B8%B0%ED%9A%8D%EC%84%9C">기획서 🗒</a> </li>
    </ul>
 </div>
 
