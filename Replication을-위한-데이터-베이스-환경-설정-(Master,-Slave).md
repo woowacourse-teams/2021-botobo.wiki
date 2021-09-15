@@ -75,7 +75,7 @@ $ sudo service mysqld restart
 ```shell
 [mysql] show master status;
 ```
-#### 이미지 넣기
+이 때 나오는 file 명과 Position을 기억해두자.
 
 <br><br>
 ## mysqldump를 사용하여 데이터 전달하기
