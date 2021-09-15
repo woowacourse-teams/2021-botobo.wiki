@@ -5,3 +5,7 @@
 
 
 open-in-view: false
+
+
+flyway:
+    enabled: false
