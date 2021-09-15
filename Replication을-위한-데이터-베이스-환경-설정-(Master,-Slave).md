@@ -35,6 +35,15 @@ $ sudo mysql -u root
 [mysql]> update user set plugin='mysql_native_password' where user='root';
 [mysql]> flush privileges;
 ```
+
+##7. 새로운 유저를 만들고 싶다면**
+```shell
+[mysql]> grant all privileges on *.* to '유저명'@'%' identified by '비밀번호';
+[mysql]> flush privileges;
+*.* (디비.테이블)
+'%' 외부에서도 접근가능, 내부에서만 접근하려면 localhost
+```
+
 <br><br>
 ## Master 인스턴스 설정하기
 
