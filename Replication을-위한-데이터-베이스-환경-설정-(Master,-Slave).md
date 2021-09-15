@@ -36,7 +36,7 @@ $ sudo mysql -u root
 [mysql]> flush privileges;
 ```
 
-##7. 새로운 유저를 만들고 싶다면**
+**7. 새로운 유저를 만들고 싶다면**
 ```shell
 [mysql]> grant all privileges on *.* to '유저명'@'%' identified by '비밀번호';
 [mysql]> flush privileges;
