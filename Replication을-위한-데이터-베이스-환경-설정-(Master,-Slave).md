@@ -114,7 +114,6 @@ relay_log = mysql-relay-bin
 log_slave_updates = 1
 read_only = 1
 ```
-### 무슨 옵션인지는 나중에 적기
 **2. maria db 재시작**
 ```shell
 $ sudo service mysqld restart
