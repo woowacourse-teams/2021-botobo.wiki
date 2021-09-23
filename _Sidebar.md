@@ -43,6 +43,7 @@
 - [소나큐브 도입기](https://github.com/woowacourse-teams/2021-botobo/wiki/Sonarqube-%EB%8F%84%EC%9E%85%EA%B8%B0)
 - [Flyway 도입기](https://github.com/woowacourse-teams/2021-botobo/wiki/Flyway-%EB%8F%84%EC%9E%85%EA%B8%B0)
 - [DB Replication을 위한 데이터베이스 환경 설정](https://github.com/woowacourse-teams/2021-botobo/wiki/DB-Replication%EC%9D%84-%EC%9C%84%ED%95%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95-(Master,-Slave))
+- [무중단 배포 도입기](https://github.com/woowacourse-teams/2021-botobo/wiki/%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC-%EB%8F%84%EC%9E%85%EA%B8%B0)
 
 ----
 
