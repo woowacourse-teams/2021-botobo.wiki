@@ -480,6 +480,53 @@ none
 ..
 ]
 ```
+
+
+### sample
+```json
+{
+"search": [
+    {
+     "id": 1,
+     "name": "workbook",
+     "cardCount": 1,
+     "heartCount": 10,
+     "author": "joanne",
+     "tags": [
+      {
+        "id": 1,
+        "name": "javascript"
+      },
+      {
+        "id": 2,
+        "name": "자바"
+      }
+     ]
+    }
+..
+],
+"tags": [
+  {
+    "id": 1,
+    "name": "java"
+  },
+  {
+    "id": 2,
+    "name": "javascript"
+  }
+],
+"users": [
+  {
+    "id": 1,
+    "name": "ggyool"
+  },
+  {
+    "id": 2,
+    "name": "ggyoolog"
+  }
+]
+}
+```
 ## 검색어에 해당하는 문제집의 태그 가져오는 api (필터)
 ### GET api/tags?workbook=검색어
 #### Response
