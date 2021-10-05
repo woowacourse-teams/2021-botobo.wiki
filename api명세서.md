@@ -16,9 +16,37 @@
 ```
 #### Response
 ```json
+Cookie: BTOKEN_REFRESH=botobo.new.refresh.token
+
 {
   "accessToken" : "botobo.access.token"
 }
+```
+
+## access token과 refresh token 재발급
+### GET /token
+#### Request
+```json
+Cookie: BTOKEN_REFRESH=botobo.valid.refresh.token
+```
+#### Response
+```json
+Cookie: BTOKEN_REFRESH=botobo.new.refresh.token
+
+{
+  "accessToken" : "botobo.access.token"
+}
+```
+
+## 로그아웃
+### GET /logout
+#### Request
+```json
+Cookie: BTOKEN_REFRESH=botobo.valid.refresh.token
+```
+#### Response
+```
+no-content
 ```
 
 ## 유저명 중복 조회
