@@ -1,6 +1,8 @@
 ### 보고 또 보고 (보또보) 
 
 [Home 🏡](https://github.com/woowacourse-teams/2021-botobo/wiki)
+[Service 🐸](https://botobo.kr)
+[API 🐯](https://api.botobo.kr)
 
 ----
 
@@ -10,11 +12,6 @@
       <li> <a href="https://github.com/woowacourse-teams/2021-botobo/wiki/%EB%B3%B4%EB%98%90%EB%B3%B4-%EA%B8%B0%ED%9A%8D%EC%84%9C">기획서 🗒</a> </li>
    </ul>
 </div>
-
-----
-
-### 팀 문화 👨‍👩‍👧‍👧
-- [팀 문화](/) <br>
 
 ----
 
@@ -65,22 +62,5 @@
 * [5차 스프린트 새로운 기능 도입 회의](https://github.com/woowacourse-teams/2021-botobo/wiki/8%EC%9B%94-3%EC%9D%BC-%ED%9A%8C%EC%9D%98)
 * [Lv4. 1차 새로운 기능 도입 회의](https://github.com/woowacourse-teams/2021-botobo/wiki/8%EC%9B%94-30%EC%9D%BC-%ED%9A%8C%EC%9D%98)
 * [Lv4. 2차 새로운 기능 도입 회의](https://github.com/woowacourse-teams/2021-botobo/wiki/10-5%EC%9D%BC-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98)
-
-----
-
-### 회고 👥
-<details>
-  <summary><b>데일리 회고</b></summary>
-  <ul>
-     <li><a href='https://github.com/woowacourse-teams/2021-botobo/wiki/7%EC%9B%942%EC%9D%BC(%EA%B8%88)-%ED%9A%8C%EA%B3%A0'>7월2일 회고</li>
-  </ul>
-</details>
-
-
-----
-
-### 작성 양식 ✍🏻
-- [데일리 미팅](https://github.com/seovalue/a-piece-of-cake/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AF%B8%ED%8C%85-%EC%9E%91%EC%84%B1-%EC%96%91%EC%8B%9D)
-- [회의록]()
 
 ----
