@@ -2,7 +2,7 @@
 * 상용단계에 반영된 API 명세서는 [여기](https://api.botobo.kr)에서 확인하실 수 있습니다.
 
 ## 로그인
-### POST /api/login/{socialType}
+### POST /login/{socialType}
 ### Path Parameter
 |name|Description|
 |:------:|:-----------:|
@@ -34,7 +34,7 @@
 * 실패 - 409 Conflict
 
 ## 내 정보 조회
-### GET /api/users/me
+### GET /users/me
 #### Request
 none
 #### Response
@@ -48,7 +48,7 @@ none
 ```
 
 ## 프로필 사진 수정
-### POST /api/users/profile
+### POST /users/profile
 #### Request
 #### Request
 ```json
@@ -84,7 +84,7 @@ VALUE: 새로운사진.png
 ```
 
 ## 문제집 추가
-### POST /api/workbooks
+### POST /workbooks
 #### Request
 
 ```json
@@ -143,7 +143,7 @@ none
 ```
 
 ## 로그인한 유저의 문제집 보기
-### GET /api/workbooks
+### GET /workbooks
 #### Request 
 none
 #### Response
@@ -192,7 +192,7 @@ none
 ]
 ```
 ## 문제집 수정
-### PUT /api/workbooks/{id}
+### PUT /workbooks/{id}
 #### Request
  
 ```json
@@ -242,14 +242,14 @@ none
 }
 ```
 ## 문제집 삭제
-### DELETE /api/workbooks/{id}
+### DELETE /workbooks/{id}
 #### Request
 none
 
 #### Response
 
 ## 퀴즈 생성 
-### POST /api/quizzes
+### POST /quizzes
 #### Request
 
 ```json
@@ -277,7 +277,7 @@ none
 ```
 
 ## 비회원 퀴즈 생성
-### GET /api/quizzes/guest
+### GET /quizzes/guest
 #### Request
 none
 #### Response
@@ -295,7 +295,7 @@ none
 
 
 ## 특정 문제집의 모든 카드 모아보기 
-### GET /api/workbooks/{id}/cards 
+### GET /workbooks/{id}/cards 
 #### Request
 none
 #### Response
@@ -319,7 +319,7 @@ none
 ```
 
 ## 공유 문제집 상세
-### GET /api/workbooks/public/{id}
+### GET /workbooks/public/{id}
 #### Request
 none
 #### Response
@@ -358,7 +358,7 @@ none
 
 #### Response
 HTTP status: 201 created
-Location Header: /api/workbooks/{workbookId}/cards
+Location Header: /workbooks/{workbookId}/cards
 
 
 ## 퀴즈 바로풀기
@@ -380,7 +380,7 @@ none
 ```
 
 ## 카드추가
-### POST /api/cards
+### POST /cards
 #### Request
 
 ```json
@@ -616,7 +616,7 @@ none
 ```
 
 ## 어드민 - 카드추가
-### POST /api/admin/cards
+### POST /admin/cards
 #### Request
 ```json
 {
