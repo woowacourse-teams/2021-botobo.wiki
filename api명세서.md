@@ -22,7 +22,7 @@
 ```
 
 ## 유저명 중복 조회
-### POST /api/users/name-check
+### POST /users/name-check
 #### Request
 ```json
 {
@@ -67,7 +67,7 @@ VALUE: 새로운사진.png
 ```
 
 ## 프로필 수정 api 
-### PUT /api/users/me/{id}
+### PUT /users/me/{id}
 #### Request
 ```json
 "userName": "수정된조앤",
@@ -125,7 +125,7 @@ VALUE: 새로운사진.png
 ```
 
 ## 다양한 문제집 보러가기
-### GET /api/workbooks/public
+### GET /workbooks/public
 ### Request
 none
 ### Response
@@ -601,7 +601,7 @@ none
 ```
 
 ## 어드민 - 문제집 추가
-### POST /api/admin/workbooks
+### POST /admin/workbooks
 #### Request
 ```json
 {
