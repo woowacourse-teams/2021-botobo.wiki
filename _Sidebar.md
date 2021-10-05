@@ -1,8 +1,8 @@
 ### 보고 또 보고 (보또보) 
  
-[Home 🏡](https://github.com/woowacourse-teams/2021-botobo/wiki)  
-[Service 🐸](https://botobo.kr)  
-[API 🐯](https://api.botobo.kr)  
+* [Home 🏡](https://github.com/woowacourse-teams/2021-botobo/wiki)  
+* [Service 🐸](https://botobo.kr)  
+* [API 🐯](https://api.botobo.kr)  
 
 ----
 
