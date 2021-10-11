@@ -331,6 +331,7 @@ none
 {
   "workbookId": 1,
   "workbookName": "문제집명",
+  "workbookOpened": True,
   "cards": [
     {
       "id": 1,
