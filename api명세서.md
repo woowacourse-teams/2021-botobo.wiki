@@ -628,6 +628,56 @@ none
   "heart": true
 }
 ```
+
+## 인기 문제집 조회
+### GET /ranks/workbooks
+#### Request
+none
+#### Response
+```json
+[
+    {
+        "id": 50,
+        "name": "좋아요 가장 많은 문제집",
+        "cardCount": 39,
+        "heartCount": 50,
+        "author": "joanne",
+        "tags": [
+            {
+                "id": 12,
+                "name": "java"
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "name": "두 번째로 좋아요 많은 문제집",
+        "cardCount": 39,
+        "heartCount": 30,
+        "author": "oz",
+        "tags": [
+            {
+                "id": 13,
+                "name": "javascript"
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "name": "두 번째로 좋아요 많은 문제집인데 2등보다 늦게 만들어짐",
+        "cardCount": 39,
+        "heartCount": 30,
+        "author": "middlebear",
+        "tags": [
+            {
+                "id": 14,
+                "name": "spring"
+            }
+        ]
+    }
+]
+```
+
 ## 검색어 순위 가져오기
 ### GET /ranks/search
 #### Response
