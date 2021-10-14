@@ -628,60 +628,25 @@ none
   "heart": true
 }
 ```
-
-## 어드민 - 문제집 추가
-### POST /admin/workbooks
-#### Request
-```json
-{
-   "name": "문제집 이름"
-}
+## 검색어 순위 가져오기
+### GET /ranks/search
 #### Response
 ```json
-{
-  "id": 1,
-  "name": "문제집 이름"
-}
-```
-
-## 어드민 - 카드추가
-### POST /admin/cards
-#### Request
-```json
-{
-  "question": "질문",
-  "workbookId": 1
-}
-```
-#### Response
-```json
-{
-  "id": 1,
-  "question": "질문",
-  "workbookId": 1
-}
-```
-## 어드민 - 답변 추가
-### POST /admin/answers
-#### Request
-```json
-{
-  "content": "답변~",
-  "cardId": 1
-}
-```
-#### Response
-```json
-{
-  "id": 1,
-  "content": "답변~",
-  "cardId": 1
-}
-```
-
-## 예외
-```json
-{
-    "message": "예외 메시지"
-}
+[ 
+  {
+    "keyword" : "java",
+    "rank" : 1,
+    "change" : 1
+  }, 
+  {
+    "keyword" : "react",
+    "rank" : 2,
+    "change" : -1
+  }, 
+  {
+    "keyword" : "spring",
+    "rank" : 3,
+    "change" : null
+  }
+]
 ```
