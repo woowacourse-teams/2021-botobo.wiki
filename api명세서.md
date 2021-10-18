@@ -629,7 +629,7 @@ none
 }
 ```
 
-## 인기 문제집 조회
+## 문제집 순위 가져오기
 ### GET /ranks/workbooks
 #### Request
 none
