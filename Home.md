@@ -26,3 +26,6 @@
 
 ## 🥳 Demo Sites 
 - [데모데이 사이트](https://sites.google.com/woowahan.com/wooteco-demo-3rd/%EB%B3%B4%EA%B3%A0-%EB%98%90-%EB%B3%B4%EA%B3%A0?authuser=0)
+
+## Release Notes
+- [Release notes](https://github.com/woowacourse-teams/2021-botobo/releases)
