@@ -44,6 +44,7 @@
 - [무중단 배포 도입기](https://github.com/woowacourse-teams/2021-botobo/wiki/%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC-%EB%8F%84%EC%9E%85%EA%B8%B0)  
 - [nginx 설정파일 변경하는 방법](https://github.com/woowacourse-teams/2021-botobo/wiki/nginx-%EC%84%A4%EC%A0%95-%ED%8C%8C%EC%9D%BC-%EB%B3%80%EA%B2%BD%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
 - [로그인, 로그아웃 흐름정리](https://github.com/woowacourse-teams/2021-botobo/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8,-%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83-%ED%9D%90%EB%A6%84-%EC%A0%95%EB%A6%AC)
+- [[About Redis]]
 
 ----
 
