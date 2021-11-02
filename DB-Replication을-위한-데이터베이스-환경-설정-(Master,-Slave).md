@@ -1,3 +1,11 @@
++추가
+
+## DB Replication 관련 참고 자료
+- [Real MySQL 2 - 복제]
+- [Replication with JPA](https://hyeon9mak.github.io/mysql-mariadb-replication-with-jpa/)
+- [Replication 관련 정합성 문제](https://da-nyee.github.io/posts/db-replication-data-consistency-issue/)
+- [Replication 적용기](https://parkadd.tistory.com/127)
+
 ## Slave 인스턴스에 데이터베이스 설치하기
 
 Master 데이터베이스인 main-db의 maria db 버전
