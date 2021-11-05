@@ -3,6 +3,7 @@
 * [Home 🏡](https://github.com/woowacourse-teams/2021-botobo/wiki)  
 * [Service 🐸](https://botobo.kr)  
 * [How to use 🔎](https://botobo.kr/guide)
+* [Youtube](https://www.youtube.com/watch?v=vD_MDebfVPA)
 * [API 🐯](https://api.botobo.kr)  
 
 ----
