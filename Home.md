@@ -24,6 +24,14 @@
 | <img src="https://avatars.githubusercontent.com/u/57053577?v=4" width=400px alt="카일"/> | <img src="https://avatars.githubusercontent.com/u/64782636?v=4" width=400px alt="디토"/> | <img src="https://avatars.githubusercontent.com/u/12393067?v=4" width=400px alt="중간곰"/> | <img src="https://avatars.githubusercontent.com/u/62014888?v=4" width=400px alt="오즈"> | <img src="https://avatars.githubusercontent.com/u/48251668?v=4" width=400px alt="pk"> | <img src="https://avatars.githubusercontent.com/u/48412963?v=4" width=400px alt="조앤"> |
 |프론트엔드 담당✨|프론트엔드 담당✨| 백엔드 담당🎢 |백엔드 담당🎢|백엔드 담당🎢|백엔드 담당🎢|
 
+## 프로젝트 구성
+### 백엔드 인프라 구조
+<img src="https://user-images.githubusercontent.com/48412963/140462696-3c21944d-1304-48bf-a4a7-ca53e2c4cc0b.png" width=800px>
+
+### CI/CD 구조
+<img src="https://user-images.githubusercontent.com/48412963/140462775-4ca1b1bd-5a29-4d19-bf87-1e4c3c346319.png" width=800px>
+
+
 ## 🥳 Demo Sites 
 - [데모데이 사이트](https://sites.google.com/woowahan.com/wooteco-demo-3rd/%EB%B3%B4%EA%B3%A0-%EB%98%90-%EB%B3%B4%EA%B3%A0?authuser=0)
 
