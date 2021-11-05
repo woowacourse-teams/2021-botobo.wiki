@@ -141,13 +141,14 @@ master_log_pos=[binary log 위치];
 **6. Slave 상태 확인**
 ```[mysql] show slave status;```
 
-### debugging
-master 쪽
-$ netstat -nap | grep 3306
+### debugging keyword
+```netstat -nap | grep 3306```
 
+```
 vi /etc/mysql/mariadb.conf.d/50-server.cnf 
 bind-address: 0.0.0.0
+```
 
-
-slave 쪽
+```
 stop slave; reset slave all;
+```
