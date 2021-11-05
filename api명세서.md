@@ -1,4 +1,4 @@
-* 개발단계에 반영된 API 명세서는 [여기](https://api.botobo.r-e.kr)에서 확인하실 수 있습니다.
+* 개발단계에 반영된 API 명세서는 [여기](https://api.dev.botobo.kr)에서 확인하실 수 있습니다.
 * 상용단계에 반영된 API 명세서는 [여기](https://api.botobo.kr)에서 확인하실 수 있습니다.
 
 ## 로그인
